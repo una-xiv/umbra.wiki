@@ -1,4 +1,4 @@
-# Umbra Plugin Development
+# Creating a new plugin
 
 Umbra supports custom plugins to extend its functionality and provide additional toolbar widgets and world marker types.
 Plugins are written in C# and are loaded as DLL files at runtime by Umbra. Plugins can be loaded from the _Plugins
