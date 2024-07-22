@@ -16,7 +16,7 @@ The following additions were added to Umbra in this version:
 - Added an option to configure the weather icon's Y-offset.
 - Added an option to hide the item level from the gearset switcher widget toolbar button.
 
-## Fixes and improvements
+## Fixes & Improvements
 
 - Fixed French label being too long for the "Companion Information" button in the companion widget.
 - Increased the drawing area of world markers by a few pixels to mitigate potential text cutoff
