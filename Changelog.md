@@ -1,3 +1,27 @@
+# Umbra 2.1.4
+
+## New additions
+
+The following additions were added to Umbra in this version:
+
+- Added tooltip support for custom button and menu widgets.
+- Added an option to open the Favorites menu on the teleport widget by default.
+- Added an option to desaturate the icon on the online status widget.
+- Added a right-click handler to the plugin list widget to open Dalamud's Plugin installer window.
+- Added text offset options to the Flag marker widget.
+- Added text offset and icon control options to the Durability and Spiritbond widget.
+- Added a shortcut to the Materia Melding window to the Durability and Spiritbond widget.
+- Added an option to the experience bar widget to keep it visible at max level (by Drakime)
+- Added the ability to hide all text from the Weather Forecast widget.
+- Added an option to configure the weather icon's Y-offset.
+- Added an option to hide the item level from the gearset switcher widget toolbar button.
+
+## Fixes and improvements
+
+- Fixed French label being too long for the "Companion Information" button in the companion widget.
+
+***
+
 # Umbra 2.1.3
 
 ## Updated Gearset Switcher
