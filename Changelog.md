@@ -19,6 +19,7 @@ The following additions were added to Umbra in this version:
 ## Fixes and improvements
 
 - Fixed French label being too long for the "Companion Information" button in the companion widget.
+- Increased the drawing area of world markers by a few pixels to mitigate potential text cutoff
 
 ***
 
