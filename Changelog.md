@@ -9,7 +9,7 @@ always have to open the Umbra Settings window, find the widget, open it and clic
 Continuously doing this can take up quite some time.
 
 You can now enable **Widget Quick Setting Access** which allows you to immediately access the
-settings window of individual widgets by holding `control` + `shift` and right-clicking the
+settings window of individual widgets by holding `control` + `shift` and `right-click` the
 widget on the toolbar.
 
 > Note that some widgets that are normally not interactive _may_ show highlight effects when your
