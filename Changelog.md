@@ -2,13 +2,21 @@
 
 ## New additions
 
+### Added more button background styles for the gearset switcher popup
 
+There have been numerous requests of either hiding or being able to customize the gradient colors of the gearset buttons in the gearset switcher popup. This update introduces a new option in the widget settings that allows you to choose one of 6 possible styles: Four gradients, solid color or none. The colors that are used for the roles are now customizable too in the Appearance tab, allowing you to define your own colors that best match your custom color profile!
+
+### Other additions in this version
+
+- Added an option to show/hide the experience bar on the gearset buttons in the the gearset switcher.
+- Added an option to show/hide the item level on the gearset buttons in the the gearset switcher.
 
 ## Fixes & Improvements
 
 - The glamour plate button in the gearset switcher popup header will now use the regular glamour plate window, instead of the linking to gearset one.
 - Fixed teleport costs not updating correctly in the teleport menu widget.
 - Fixed "minimum amount of columns" not working properly in the favorites tab of the teleport menu widget.
+- Fixed incorrect spacing with neighboring widgets when using an undecorated inventory space widget.
 
 ***
 
