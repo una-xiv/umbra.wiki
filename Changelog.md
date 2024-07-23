@@ -10,6 +10,7 @@ There have been numerous requests of either hiding or being able to customize th
 
 - Added an option to show/hide the experience bar on the gearset buttons in the the gearset switcher.
 - Added an option to show/hide the item level on the gearset buttons in the the gearset switcher.
+- Added an option to the location widget that allows you to show both map and district in a single line.
 
 ## Fixes & Improvements
 
