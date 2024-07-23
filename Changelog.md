@@ -17,7 +17,8 @@ There have been numerous requests of either hiding or being able to customize th
 - Fixed teleport costs not updating correctly in the teleport menu widget.
 - Fixed "minimum amount of columns" not working properly in the favorites tab of the teleport menu widget.
 - Fixed incorrect spacing with neighboring widgets when using an undecorated inventory space widget.
-- Swap Dalamud Plugins and Settings buttons in the main menu (by Emma)
+- Swap Dalamud Plugins and Settings buttons in the main menu to make the sorting consistent with the ESC-menu (by Emma)
+- Hide the level and experience of your Chocobo if it is already max level in the companion popup.
 
 ***
 
