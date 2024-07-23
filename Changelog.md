@@ -1,3 +1,17 @@
+# Umbra 2.1.6
+
+## New additions
+
+
+
+## Fixes & Improvements
+
+- The glamour plate button in the gearset switcher popup header will now use the regular glamour plate window, instead of the linking to gearset one.
+- Fixed teleport costs not updating correctly in the teleport menu widget.
+- Fixed "minimum amount of columns" not working properly in the favorites tab of the teleport menu widget.
+
+***
+
 # Umbra 2.1.5
 
 ## New additions
