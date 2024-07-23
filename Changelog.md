@@ -2,7 +2,7 @@
 
 ## New additions
 
-### Quick Access to widget settings
+### Quick Access to Widget Settings
 
 As you might have noticed, editing widget instance settings can become a bit cumbersome if you
 always have to open the Umbra Settings window, find the widget, open it and click the cog icon.
