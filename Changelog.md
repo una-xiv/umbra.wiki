@@ -1,3 +1,27 @@
+# Umbra 2.1.7
+
+## New additions
+
+The Custom Menu widget has received the following additions:
+
+- Added an option to inverse the order of menu entries.
+- Added an option that determines whether the menu should close when an entry has been clicked.
+- Added an option to control the priority of item quality for item-mode buttons.
+- Added a "Separator" menu item type to the Custom Menu entry with support for labels. Note that this functions as a "group", meaning that items below this are part of this group. This is noticeable when reversing the order of items.
+
+## Fixes & Improvements
+
+- Fixed Umbra being active while at the Aesthetician.
+- Fixed an empty "Debug" window window appearing when going into HUD editing mode.
+- Fixed the gearset switcher opening the wrong portrait when opening the portrait editor from the context menu.
+- Fixed the Inventory Space widget sometimes crashing when using the saddlebags as an information source.
+- Fixed Companion widget not working properly in Leve quests (by [Drakime](https://github.com/Drakime)).
+- Fixed German translation for "Withdraw" in the companion widget (by [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixed the Durability & Spiritbond widget not updating properly during PvP (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixed an issue in the Custom Menu and Item Button widgets where Item Quality priority of NQ/HQ-only as not working correctly.
+
+***
+
 # Umbra 2.1.6
 
 ## New additions
