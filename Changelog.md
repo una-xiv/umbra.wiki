@@ -2,10 +2,14 @@
 
 ## New additions
 
-
+- Added world markers for party members. Ideal when participating in FATE trains!
+- Added a right-click action to the Companion Widget to open the native companion window.
+- Added a click action to the Location widget to open and close the world map.
 
 ## Fixes & Improvements
 
+- Implemented a simple validation system for custom plugins to ensure they don't break Umbra itself due to breaking changes.
+- Permanently removed interactivity on the Spacer widget due to an issue with ImGui requiring clickable 'windows' being 32x32 pixels in size. This caused for overlap on neighboring widgets, resulting in them not being clickable anymore.
 - Fixed buttons overlapping in the Companion Widget popup when using German languages (by [Bloodsoul](https://github.com/Bloodsoul))
 
 ***
