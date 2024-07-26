@@ -3,6 +3,7 @@
 ## New additions
 
 - Added world markers for party members. Ideal when participating in FATE trains!
+- Added an option to set a fixed width to some widgets (location, weather, gearset, etc.) to help stabilize your toolbar layout a bit.
 - Added an indicator (counter) to the "Add Widget" window that shows how many instances of that widget type are currently on your toolbar. This should make it easier to find newly added widget types.
 - Added a right-click action to the Companion Widget to open the native companion window.
 - Added a click action to the Location widget to open and close the world map.
