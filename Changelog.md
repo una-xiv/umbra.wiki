@@ -1,3 +1,15 @@
+# Umbra 2.1.8
+
+## New additions
+
+
+
+## Fixes & Improvements
+
+- Fixed buttons overlapping in the Companion Widget popup when using German languages (by [Bloodsoul](https://github.com/Bloodsoul))
+
+***
+
 # Umbra 2.1.7
 
 ## New additions
