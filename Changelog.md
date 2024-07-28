@@ -1,3 +1,11 @@
+# Umbra 2.1.10
+
+## New Additions
+
+- Added world markers for Aether Currents. Note that you need to be within 100 yalms for these to show up and have completed the necessary quest requirements.
+
+***
+
 # Umbra 2.1.9
 
 ## Fixes & Improvements
