@@ -8,7 +8,7 @@
 
 ## Fixes & Improvements
 
-- Fixed disposal of resources when unloading or restarting the plugin. (Thanks Hasel & Wildwolf!)
+- Fixed disposal of resources when unloading or restarting the plugin. (Big thanks to Hasel & Wildwolf!)
 
 ***
 
