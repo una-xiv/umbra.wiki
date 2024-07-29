@@ -11,6 +11,7 @@
 
 ## Fixes & Improvements
 
+- Fixed retainers without a job not being visible in the retainer widget popup.
 - Fixed the "Completed" translation for ventures in the retainer widget.
 - Fixed some German translations in the retainer widget (by [Bloodsoul](https://github.com/Bloodsoul))
 
