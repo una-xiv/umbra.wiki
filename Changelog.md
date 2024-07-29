@@ -1,3 +1,16 @@
+# Umbra 2.2.1
+
+## New Additions
+
+- Added an "Emote Chat" indicator widget that shows you if and when emotes are being sent to the chat, with an option to toggle it on or off.
+
+
+## Fixes & Improvements
+
+- Fixed the "Completed" translation for venctures in the retainer widget.
+
+***
+
 # Umbra 2.2.0
 
 ## New Additions
