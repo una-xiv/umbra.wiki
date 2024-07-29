@@ -7,6 +7,7 @@
 - Added an option to the "Gathering Nodes" world markers to toggle showing the node contents on/off to reduce screen clutter.
 - Added an option to the "Item Button" widget to show the amount of the configured item in your inventory.
 - Added an option to the "Custom Button" widget to set a fixed button width.
+- Added an option to the "Companion" widget to desaturate the toolbar button icon.
 
 ## Fixes & Improvements
 
