@@ -1,3 +1,12 @@
+# Umbra 2.2.2
+
+## Fixes & Improvements
+
+- Fixed the French translation for "Retainer".
+- Fixed a crash that may occur when switching zones due to the Aether Current world marker factory trying to read from protected memory.
+
+***
+
 # Umbra 2.2.1
 
 ## New Additions
