@@ -3,6 +3,8 @@
 ## New Additions
 
 - Added an "Emote Chat" indicator widget that shows you if and when emotes are being sent to the chat, with an option to toggle it on or off.
+- Added a world marker type for Waymarks.
+- Added an option to the "Gathering Nodes" world markers to toggle showing the node contents on/off to reduce screen clutter.
 
 ## Fixes & Improvements
 
