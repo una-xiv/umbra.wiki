@@ -4,10 +4,10 @@
 
 - Added an "Emote Chat" indicator widget that shows you if and when emotes are being sent to the chat, with an option to toggle it on or off.
 
-
 ## Fixes & Improvements
 
-- Fixed the "Completed" translation for venctures in the retainer widget.
+- Fixed the "Completed" translation for ventures in the retainer widget.
+- Fixed some German translations in the retainer widget (by [Bloodsoul](https://github.com/Bloodsoul))
 
 ***
 
