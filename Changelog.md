@@ -3,6 +3,7 @@
 ## New Additions
 
 - Added a "Collection Item Button" widget that allows placing a button on your toolbar for quick access to a collection item.
+- Added a world marker type for "Sightseeing Log Vistas" that you have yet to complete.
 - Added support for outline colors (UIGlow) for the server info bar entries.
 - Added dynamically changing mouse cursors for interactive elements.
 - Added cooldown timers in the travel menu for items and the Return action
