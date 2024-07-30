@@ -1,9 +1,9 @@
 # Umbra 2.2.4
 
-# New Additions
+## New Additions
 
 
-# Fixes & Improvements
+## Fixes & Improvements
 
 - Fixes in German translations for Aether Currents & Sightseeing Log Vistas (by [Bloodsoul](https://github.com/Bloodsoul))
 
