@@ -1,9 +1,22 @@
 # Umbra 2.2.4
 
+# New Additions
+
+
+# Fixes & Improvements
+
+- Fixes in German translations for Aether Currents & Sightseeing Log Vistas (by [Bloodsoul](https://github.com/Bloodsoul))
+
+***
+
+# Umbra 2.2.3.1 (Hotfix)
+
+Reverted the dynamic cursor change when hovering over interactive elements. Apparently the game plays a clicky sound
+effect when the mouse cursor changes. I had no idea it did this. Apologies for the inconvenience!
+
 ## New Additions
 
 - Added an option to the Currencies widget that allows you to manually show/hide default currencies from the menu. This allows creating custom item tracker menus that only contain the currencies/items that you want.
-
 
 ***
 
