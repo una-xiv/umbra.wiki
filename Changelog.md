@@ -6,10 +6,12 @@
 - Added a world marker type for "Sightseeing Log Vistas" that you have yet to complete.
 - Added support for outline colors (UIGlow) for the server info bar entries.
 - Added dynamically changing mouse cursors for interactive elements.
-- Added cooldown timers in the travel menu for items and the Return action
+- Added cooldown timers in the travel menu for items and the Return action.
+- Added an option to the Clock widget that allows vertical adjustments of the prefix label/symbol.
 
 ## Fixes & Improvements
 
+- Fixed minimized window state not taking UI scale into consideration, causing cut-offs in the titlebar height.
 - Fixed the check whether your Chocobo companion can actually be summoned.
 - Improved the window clipping system to better determine the outer bounds of native game windows that can overlap Umbra's windows.
 
