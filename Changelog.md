@@ -1,3 +1,12 @@
+# Umbra 2.2.4
+
+## New Additions
+
+- Added an option to the Currencies widget that allows you to manually show/hide default currencies from the menu. This allows creating custom item tracker menus that only contain the currencies/items that you want.
+
+
+***
+
 # Umbra 2.2.3
 
 ## New Additions
