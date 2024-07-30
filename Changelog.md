@@ -1,3 +1,19 @@
+# Umbra 2.2.3
+
+## New Additions
+
+- Added a "Collection Item Button" widget that allows placing a button on your toolbar for quick access to a collection item.
+- Added support for outline colors (UIGlow) for the server info bar entries.
+- Added dynamically changing mouse cursors for interactive elements.
+- Added cooldown timers in the travel menu for items and the Return action
+
+## Fixes & Improvements
+
+- Fixed the check whether your Chocobo companion can actually be summoned.
+- Improved the window clipping system to better determine the outer bounds of native game windows that can overlap Umbra's windows.
+
+***
+
 # Umbra 2.2.2
 
 ## Behavioral changes
