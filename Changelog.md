@@ -1,3 +1,36 @@
+# Umbra 2.2.5
+
+## Streamlined Widget Options
+
+This update streamlines al lot of common configuration options that allows you to customize your widgets. Some widgets will get more options compared to what they previously had, including but not limited to icon size, display modes and fixed width.
+
+Affected widges:
+
+- Collection Item Button
+- Custom Button
+- Currencies
+- Flag
+- Gearset Switcher
+- Item Button
+- Location
+- Main Menu Button
+- Menu Button
+- Weather Forecast
+
+### Breaking Changes
+
+- While refactoring this, I noticed that the Gearset Switcher was using different variable names for the top/bottom label offsets. If you customized this before, you might need to adjust these values again.
+
+- A lot of translations have been removed since these common settings now all share the same names and descriptions. As a result of this, widget settings of custom plugins that were using these translations before may show "Translation missing:...". 
+
+### Ps.
+
+Although this update does not add anything new or fancy, the main reason for it is to remove a ton of what is effectively duplicate code and make the process of creating new widgets easier and require a lot less code.
+
+This update added/modified 287 lines, and simultaneously removed 2,061 lines from the codebase.
+
+***
+
 # Umbra 2.2.4
 
 ## New Additions
