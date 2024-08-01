@@ -3,6 +3,7 @@
 ## New Additions
 
 - Added a search box to the "Add Widget" and "Widget Settings" windows.
+- Added a world marker type for Treasure Chests.
 - Added a "show coordinates" option to the Location Widget. Note that this _replaces_ the district name when enabled in order to keep things condensed.
 
 
