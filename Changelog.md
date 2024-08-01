@@ -19,7 +19,7 @@ Affected widges:
 
 ### Breaking Changes
 
-3 internal configuration variable names got renamed with this change. This means that the following options may have been changed, depending on your widget settings:
+3 internal configuration variable names got renamed with this change. This means that the following options may have been reset, depending on your widget settings:
 
 - The gearset switcher Top & Bottom text vertical offsets are reset to `-1` and `1` respectively.
 - The main menu button widget's icon desaturation setting has been reset to `false`, meaning it will show up in color.
@@ -28,7 +28,7 @@ A lot of translations have been removed since these common settings now all shar
 
 ### Ps.
 
-Although this update does not add anything new or fancy, the main reason for it is to remove a ton of what is effectively duplicate code and make the process of creating new widgets easier and require a lot less code. This alleviates a higher maintenance burden and quickens the review process, since there is generally less code that needs reviewing. 
+Although this update does not add anything new or fancy, the main reason for it is to remove a ton of what is effectively duplicate code and make the process of creating new widgets easier and require a lot less code. This alleviates some maintenance burden and quickens the review process, since there is generally less code that needs reviewing in the future.
 
 -# This update removed approximately 2100 lines of code and translations from the codebase.
 
