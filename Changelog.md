@@ -4,7 +4,7 @@
 
 This update streamlines al lot of common configuration options that allows you to customize your widgets. Some widgets will get more options compared to what they previously had, including but not limited to icon size, display modes and fixed width.
 
-Affected widges:
+Affected widgets:
 
 - Collection Item Button
 - Companion Widget
