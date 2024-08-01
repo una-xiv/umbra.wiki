@@ -7,14 +7,15 @@ This update streamlines al lot of common configuration options that allows you t
 Affected widges:
 
 - Collection Item Button
+- Companion Widget
 - Custom Button
+- Custom Menu Button
 - Currencies
 - Flag
 - Gearset Switcher
 - Item Button
 - Location
 - Main Menu Button
-- Menu Button
 - Weather Forecast
 
 ### Breaking Changes
