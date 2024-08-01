@@ -25,9 +25,14 @@ Affected widges:
 
 ### Ps.
 
-Although this update does not add anything new or fancy, the main reason for it is to remove a ton of what is effectively duplicate code and make the process of creating new widgets easier and require a lot less code.
+Although this update does not add anything new or fancy, the main reason for it is to remove a ton of what is effectively duplicate code and make the process of creating new widgets easier and require a lot less code. This alleviates a higher maintenance burden and quickens the review process, since there is generally less code that needs reviewing. 
 
 This update added/modified 287 lines, and simultaneously removed 2,061 lines from the codebase.
+
+### Additional improvements & fixes
+
+- The items listed in the durability widget are now sorted based on spiritbond value by default.
+- Fixed the French translation for Sightseeing Log vista world markers.
 
 ***
 
