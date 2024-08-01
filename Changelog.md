@@ -19,9 +19,12 @@ Affected widges:
 
 ### Breaking Changes
 
-- While refactoring this, I noticed that the Gearset Switcher was using different variable names for the top/bottom label offsets. If you customized this before, you might need to adjust these values again.
+3 internal configuration variable names got renamed with this change. This means that the following options may have been changed, depending on your widget settings:
 
-- A lot of translations have been removed since these common settings now all share the same names and descriptions. As a result of this, widget settings of custom plugins that were using these translations before may show "Translation missing:...". 
+- The gearset switcher Top & Bottom text vertical offsets are reset to `-1` and `1` respectively.
+- The main menu button widget's icon desaturation setting has been reset to `false`, meaning it will show up in color.
+
+A lot of translations have been removed since these common settings now all share the same names and descriptions. As a result of this, widget settings of custom plugins that were using these translations before may show "Translation missing:...". 
 
 ### Ps.
 
