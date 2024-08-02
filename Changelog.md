@@ -1,3 +1,20 @@
+# Umbra 2.2.6
+
+## A gift to all the role-playing enthusiasts
+
+A new "Emote List" widget has been added that allows quick and easy access to a customizable grid of emotes. 
+
+The widget supports up to 4 categories with customizable names which are presented to you as "tabs". The tab-strip is hidden if only one category is enabled (default). Each tab contains a grid of 8 by 8 assignable slots, making up for a total of 32 buttons per tab, or 128 slots in total. Right-clicking a slot shows a context menu from which you can open the "Emote Picker" or clear the selected slot.
+
+Enjoy!
+
+## Additional Improvements & Fixes
+
+- Fixed the missing translations of the "default widget settings" that came with the last update.
+- Fixed a crash that could occur when an invalid Icon ID was selected in one of the widget configuration windows.
+
+***
+
 # Umbra 2.2.5
 
 ## Streamlined Widget Options
