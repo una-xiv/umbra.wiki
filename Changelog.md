@@ -1,10 +1,22 @@
+# Umbra 2.2.7
+
+## Need more space?
+
+This update introduces the "**Unified Main Menu**" widget, which consolidates all main menu buttons into a single uniform widget, which almost looks like the Windows Start Menu. It even has a little modifiable avatar picture shown in the header like the old Windows XP days. The button itself is fully customizable, similar to the custom button.
+
+You can "pin" your favorite entries to the main menu itself for quick & easy access. Right-click on any (non-disabled) entry to bring up the context menu which allows you to pin and unpin items. Pinned items can be sorted from their context menus as well.
+
+## Additional Improvements & Fixes
+
+- Fixed missing translations in the Experience Bar widget (by [Bloodsoul](https://github.com/Bloodsoul)).
+
 # Umbra 2.2.6
 
 ## A gift to all the role-playing enthusiasts
 
-A new "Emote List" widget has been added that allows quick and easy access to a customizable grid of emotes. 
+This update adds a new "Emote List" widget, providing quick and easy access to a customizable grid of emotes.
 
-The widget supports up to 4 categories with customizable names which are presented to you as "tabs". The tab-strip is hidden if only one category is enabled (default). Each tab contains a grid of 8 by 8 assignable slots, making up for a total of 32 buttons per tab, or 128 slots in total. Right-clicking a slot shows a context menu from which you can open the "Emote Picker" or clear the selected slot.
+The widget supports up to four categories with customizable names, presented as "tabs." The tab strip is hidden if only one category is enabled (_default_). Each tab contains a grid of 8x8 assignable slots, offering a total of 32 buttons per tab, or a _whopping_ 128 slots in total. Right-clicking a slot opens a context menu, allowing you to access the "Emote Picker" or clear the selected slot.
 
 Enjoy!
 
