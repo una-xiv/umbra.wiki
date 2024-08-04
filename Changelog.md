@@ -2,7 +2,8 @@
 
 ## New Additions
 
-
+- Added an option to desaturate menu icons to the "Unified Main Menu" widget.
+- Added an option to manually set the banner position in the "Unified Main Menu" widget.
 
 
 ## Fixes & Improvements
