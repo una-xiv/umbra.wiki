@@ -6,7 +6,8 @@
 - Added an option to manually set the banner position in the "Unified Main Menu" widget.
 - Added an option to configure the currency separator character for the "Retainers" widget.
 - Added options to show/hide columns in the "Retainers" widget.
-
+- Added options to configure what exactly to display in the sub-label of the Gearset Switcher. These options are named **Info Type** and can be configured individually for jobs you are still leveling and jobs at the level cap. Note that these options _replaced_ the previous "Show Item Level" option. If you had it disabled before, you'll need to set the option to "None".
+- Added an option to display synced job level in the Gearset Switcher info label (only if the above isn't set to "None" or "Item Level").
 
 ## Fixes & Improvements
 
