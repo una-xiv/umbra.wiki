@@ -13,6 +13,7 @@
 
 - The "Durability & Spiritbond" widget will now disable the repair button if you don't own any Dark Matter, otherwise it will show how many you have on the button and which grade. The button only shows the highest grade of Dark Matter that you own.
 - Updated the drawing library to use a shared framebuffer in case multiple plugins use it to preserve a bit of RAM.
+- Increased the configurable lower bounds of the toolbar margins to allow the toolbar to go offscreen further than -1px.
 
 ***
 
