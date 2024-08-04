@@ -1,3 +1,16 @@
+# Umbra 2.2.8
+
+## New Additions
+
+
+
+
+## Fixes & Improvements
+
+- Updated the drawing library to use a shared framebuffer in case multiple plugins use it to preserve a bit of RAM.
+
+***
+
 # Umbra 2.2.7
 
 ## Need more space?
