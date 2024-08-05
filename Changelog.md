@@ -1,3 +1,13 @@
+# Umbra 2.2.10
+
+## New Additions
+
+- Added a separate font configuration option for World Markers. This one defaults to Dalamud's default font. You can customize world marker fonts in the Appearance tab.
+- Added an option to the "Unified Main Menu" widget that allows you to change the banner color from "Window Accent", "Job role color" or "None".
+- Added an option to the "Unified Main Menu" widget in which you can specify the way your character's name is drawn (full name, first name, last name or initials)
+
+***
+
 # Umbra 2.2.9
 
 ## Societal Relations
