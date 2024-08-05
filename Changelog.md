@@ -6,6 +6,12 @@
 - Added an option to the "Unified Main Menu" widget that allows you to change the banner color from "Window Accent", "Job role color" or "None".
 - Added an option to the "Unified Main Menu" widget in which you can specify the way your character's name is drawn (full name, first name, last name or initials)
 
+## Fixes & Improvements
+
+- Fixed Multi-Monitor support for World Markers and the toolbar.
+- Fixed broken toolbar and marker positions when the game is running in windowed mode.
+- Updated the Sightseeing Log Vista markers for the new Dalamud version (_Please restart your game if you haven't already done so!_)
+
 ***
 
 # Umbra 2.2.9
