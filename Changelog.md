@@ -1,3 +1,16 @@
+# Umbra 2.2.11
+
+## New Additions
+
+- Add an option to the Flag widget that allows you to send a chat message on middle-mouse click with the flags coordinates.
+ - A configurable chat prefix is _required_, for example: `/p My flag is at`.
+ - You cannot send more than 1 message every 3 seconds.
+
+## Fixes & Improvements
+
+- Disabled the toolbar sliding animation when Dalamud's "Multi-monitor support" is enabled, since this seems to cause significant drops in FPS for some users due to the toolbar being physically pushed off-screen.
+- Did some preliminary work for a future custom deliveries widget.
+
 # Umbra 2.2.10
 
 ## New Additions
