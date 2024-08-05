@@ -1,3 +1,12 @@
+# Umbra 2.2.12
+
+## New Additions
+
+- Added "Safe Zone" configuration options to the World Marker's Compass settings. A safe zone is an imaginary box on your screen that you can shrink down from the edges of the screen based on the given width & height values. Whenever a world marker is outside of this boundary, the direction indicator will show for that marker. This effectively means that world markers don't necessarily have to be off-screen before a direction indicator shows up. This is particularly useful for ultra-wide users when world markers are at the sides of the screen where you normally aren't paying much attention to.
+
+
+***
+
 # Umbra 2.2.11
 
 ## New Additions
@@ -10,6 +19,8 @@
 
 - Disabled the toolbar sliding animation when Dalamud's "Multi-monitor support" is enabled, since this seems to cause significant drops in FPS for some users due to the toolbar being physically pushed off-screen.
 - Did some preliminary work for a future custom deliveries widget.
+
+***
 
 # Umbra 2.2.10
 
