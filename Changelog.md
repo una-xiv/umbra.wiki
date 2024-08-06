@@ -2,7 +2,7 @@
 
 ## New Additions
 
-- Added a "Custom Deliveries" widget to quickly given you an overview of your weekly deliveries with your trusted clients. Entries in the popup have context menus that allow you to open their details window, as well as teleport to a nearby Aetheryte.
+- Added a "Custom Deliveries" widget to quickly give you an overview of your weekly deliveries with your trusted clients. Entries in the popup have context menus that allow you to open their details window, as well as teleport to a nearby Aetheryte.
 - Added "Safe Zone" configuration options to the World Marker's Compass settings. A safe zone is an imaginary box on your screen that you can shrink down from the edges of the screen based on the given width & height values. Whenever a world marker is outside of this boundary, the direction indicator will show for that marker. This effectively means that world markers don't necessarily have to be off-screen before a direction indicator shows up. This is particularly useful for ultra-wide users when world markers are at the sides of the screen where you normally aren't paying much attention to.
 - Added a separate option to the "Currencies" widget to show/hide the tracked currency cap on the toolbar widget itself.
 
