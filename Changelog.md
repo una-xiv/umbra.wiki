@@ -1,3 +1,12 @@
+# Umbra 2.2.14
+
+## Fixes
+
+- Fixed missing picture of Margrat in the Custom Deliveries widget.
+- Fixed the "Allowance" translations and simplified the display in both "Societal Relations" and "Custom Deliveries" widgets.
+
+***
+
 # Umbra 2.2.13
 
 ## New Additions
