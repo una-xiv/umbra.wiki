@@ -8,6 +8,7 @@
 ## Fixes & Improvements
 
 - Do a case insensitive comparison in the gearset switcher popup for gearset names and job names to determine whether the job label should be hidden.
+- Fixed an issue that sometimes caused widgets not shrinking in width when their text labels are updated.
 
 ***
 
