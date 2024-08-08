@@ -12,6 +12,7 @@ The panel is customizable in size, meaning you can define how tall or wide the p
 - Fixed the Societal Relations widget automatically expanding in width when a custom UI scale was used.
 - Fixed an issue in the drawing library where the "gap" between nodes did not take custom UI scale into account.
 - Fixed the "Main Menu Button" popups not syncing properly.
+- Fixed a couple of minor translation issues.
 
 ***
 
