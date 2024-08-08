@@ -1,3 +1,20 @@
+# Umbra 2.2.15
+
+## Shortcut Panel
+
+Have you ever found yourself in need of more hotbars for things that isn't job-related? This update introduces a new widget, the "Shortcut Panel", which is effectively an additional hotbar (panel). It looks similar to the Emote widget but instead of only being capable of holding emotes, it can contain a whole bunch of stuff, including items from your inventory, mounts, minions, stored macros, and even shortcuts to your commonly used crafting recipes.
+
+The panel is customizable in size, meaning you can define how tall or wide the panel is up to a maximum of 16x16 slots. Similar to the emote list widget, this widget also supports up to 4 customizable categories, allowing you to hold a total of 256 slots per category or 1024 in total.
+
+## Fixes & Improvements
+
+- Added "Looking to Meld" & "Looking for Party" statuses to the "Online Status" widget.
+- Fixed the Societal Relations widget automatically expanding in width when a custom UI scale was used.
+- Fixed an issue in the drawing library where the "gap" between nodes did not take custom UI scale into account.
+- Fixed the "Main Menu Button" popups not syncing properly.
+
+***
+
 # Umbra 2.2.14
 
 ## Fixes
