@@ -7,6 +7,7 @@
 
 ## Fixes & Improvements
 
+- Added _partial_ support for custom icons set via `/micon` and `/macroicon` in stored macros. Gearset icons and ID's (from SimpleTweaks' Extended Macro Icon tweak) are now picked up by the shortcut panel widget.
 - Implemented shared clip-region support for DelvUI. This should make sure that DelvUI no longer intercepts mouse clicks when an Umbra widget or window is on top of a DelvUI element.
 - Fixed correct macros not being selected correctly from the Macro picker in the shortcut panel widget. 
 - Fixed the Societal Relations widget from growing horizontally while UI scale is < 100.
