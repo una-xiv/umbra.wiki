@@ -1,3 +1,18 @@
+# Umbra 2.2.16
+
+## New Additions
+
+- Added a "Key Item Picker" to the "Shortcut Panel" widget. This means that you can now pin your Wondrous Tails book to your shortcut panel.
+
+## Fixes & Improvements
+
+- Implemented shared clip-region support for DelvUI. This should make sure that DelvUI no longer intercepts mouse clicks when an Umbra widget or window is on top of a DelvUI element.
+- Fixed correct macros not being selected correctly from the Macro picker in the shortcut panel widget. 
+- Fixed the Societal Relations widget from growing horizontally while UI scale is < 100.
+- Fixed the bottom padding (or lack thereof) of the shortcut panel widget.
+
+***
+
 # Umbra 2.2.15
 
 ## Shortcut Panel
