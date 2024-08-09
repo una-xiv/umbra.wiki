@@ -2,7 +2,8 @@
 
 ## New Additions
 
-- Added a "Key Item Picker" to the "Shortcut Panel" widget. This means that you can now pin your Wondrous Tails book to your shortcut panel.
+- Added a "Key Item Picker" to the "Shortcut Panel" widget. This means that you can now pin your Wondrous Tails book to your shortcut panel, amongst other things.
+
 
 ## Fixes & Improvements
 
