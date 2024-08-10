@@ -1,3 +1,34 @@
+# Umbra 2.2.17
+
+## New Additions
+
+- Added a "Collections Item Picker" to the "Shortcut Panel".
+- Added two colors for "Experience Bar" and "Experience Bar (Rested)" to facilitate customizable colors for the updated experience bar widget. This color applies to the experience bar shown in the gearset switcher as well.
+- Added an option to show the experience percentage in the gearset switcher. This allows you to toggle both the bar and percentage label individually.
+- Added an option to allow submenus in the "Unified Menu Widget" to be opened on mouse over rather than clicking.
+- Added an option to the "Gearset Switcher" widget that allows you to "hide" gearsets based on a name prefix.
+- Added an option to show/hide empty slots in the "Emote List" widget.
+
+### Behavioral Additions
+
+This update allows you to customize how popups from widgets are activated using the "Popup Activation Method" option. You can choose one of three options:
+
+- `ClickAndHover` (Default) - Requires clicking on one widget after which hovering over other widgets opens their popups for as long as a popup is open.
+- `Click` - This effectively disables the "hover" trigger and requires clicking to open and close widgets.
+- `Hover` - Immediately opens popup widgets when your mouse cursor is over an associated widget.
+
+You can find this option in "General Settings" -> "Toolbar Settings". 
+
+## Fixes & Improvements
+
+- Implemented improvements to the experience bar widget to show the sanctuary and level-sync icon, as well as rested experience.
+- Fixed DelvUI clip regions lingering after closing an Umbra window.
+- Fixed Societal Relations widget automatically resizing on custom UI scales (For real this time)
+- Fixed the auto-hide trigger region when the toolbar height was set to a larger value than 48.
+- Fixed / streamlined translations in the Accessibility & Battle Effects widget (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+***
+
 # Umbra 2.2.16
 
 ## New Additions
