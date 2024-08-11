@@ -1,11 +1,3 @@
-# Umbra 2.2.18
-
-## New Additions
-
-- Added two options to the "Unified Main Menu" widget that allows you to customize the widths of the main menu and sub-menus individually.
-
-***
-
 # Umbra 2.2.17
 
 ## New Additions
@@ -16,6 +8,7 @@
 - Added an option to allow sub-menus in the "Unified Menu Widget" to be opened on mouse over rather than clicking.
 - Added an option to the "Gearset Switcher" widget that allows you to "hide" gearsets based on a name prefix.
 - Added an option to show/hide empty slots in the "Emote List" widget.
+- Added two options to the "Unified Main Menu" widget that allows you to customize the widths of the main menu and sub-menus individually.
 
 ### Behavioral Additions
 
