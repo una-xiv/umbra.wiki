@@ -1,3 +1,11 @@
+# Umbra 2.2.18
+
+## New Additions
+
+- Added two options to the "Unified Main Menu" widget that allows you to customize the widths of the main menu and sub-menus individually.
+
+***
+
 # Umbra 2.2.17
 
 ## New Additions
