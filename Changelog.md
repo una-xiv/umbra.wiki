@@ -5,7 +5,7 @@
 - Added a "Collections Item Picker" to the "Shortcut Panel".
 - Added two colors for "Experience Bar" and "Experience Bar (Rested)" to facilitate customizable colors for the updated experience bar widget. This color applies to the experience bar shown in the gearset switcher as well.
 - Added an option to show the experience percentage in the gearset switcher. This allows you to toggle both the bar and percentage label individually.
-- Added an option to allow submenus in the "Unified Menu Widget" to be opened on mouse over rather than clicking.
+- Added an option to allow sub-menus in the "Unified Menu Widget" to be opened on mouse over rather than clicking.
 - Added an option to the "Gearset Switcher" widget that allows you to "hide" gearsets based on a name prefix.
 - Added an option to show/hide empty slots in the "Emote List" widget.
 
