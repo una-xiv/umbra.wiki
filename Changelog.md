@@ -1,3 +1,30 @@
+# Umbra 2.2.18
+
+## Auxiliary Bar
+
+This update introduces the **Auxiliary Bar**, which is an _additional toolbar_ that can placed anywhere on the screen to host additional widgets, next to the main toolbar. This toolbar is a _simplified_ version of the main toolbar and is designed to automatically grow in size as you add widgets to it. Since it can be placed anywhere on the screen, it is not meant to stretch to the edges of the screen by design, and also consists of one "column" compared to the three the main toolbar has. You can customize the alignment of this bar to control the way widget popups are positioned.
+
+This toolbar shares the same profile as the main toolbar. This means that any toolbar profiles you have will store widgets on the auxiliary bar as well. You can find a dedicated section to customize this bar in Umbra's settings window under the "_Auxiliary Widgets_" category.
+
+## To DelvUI users
+
+Umbra 2.2.17 introduced interoperability which prevents DelvUI from intercepting mouse events while a widget or window is rendered on top of a DelvUI element. DelvUI's latest update also underwent modifications to the way how mouse events are handled. In case you are one of the people that has been having issues with DelvUI elements not being interactable or partially cut off, you can now _disable_ this interoperability from the "Window Settings" in Umbra's settings window to alleviate potential causes of these issues.
+
+This option may get removed in the future, depending on whether it is still needed once DelvUI has reworked their internal handling of mouse events.
+
+## Fixes & Improvements
+
+- Added a safe-guard against broken texture/UI mods that could cause Umbra to crash.
+- Texture cache is now disposed upon unloading/reloading the plugin.
+- Improved the visual style of the "Unified Main Menu" widget to fix the inconsistencies with rounded corners in floating-mode.
+- Fixed the rounded corner issue in the "Experience Bar" widget for the rested-XP portion of the bar.
+- Removed the rested XP from the "Experience Bar" widget when "Precise Experience Points" is enabled to reduce clutter. The information is still available in the tooltip.
+- Added two Y-offset options for both the Sanctuary and level-sync icons in the "Experience Bar" widget in case they are positioned poorly due to custom font configurations.
+- Fixed the "Flag" widget sometimes reporting the wrong Gil cost for a nearby teleport.
+- Updated German translations in the "Accessibility" and "Gearset Switcher" widgets (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+***
+
 # Umbra 2.2.17
 
 ## New Additions
