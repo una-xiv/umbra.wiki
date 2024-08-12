@@ -8,7 +8,7 @@ This toolbar shares the same profile as the main toolbar. This means that any to
 
 ## To DelvUI users
 
-Umbra 2.2.17 introduced interoperability which prevents DelvUI from intercepting mouse events while a widget or window is rendered on top of a DelvUI element. DelvUI's latest update also underwent modifications to the way how mouse events are handled. In case you are one of the people that has been having issues with DelvUI elements not being interactable or partially cut off, you can now _disable_ this interoperability from the "Window Settings" in Umbra's settings window to alleviate potential causes of these issues.
+Umbra 2.2.17 introduced interoperability with DelvUI's window clipping system which prevents it from intercepting mouse events while an Umbra popup or window is rendered on top of a DelvUI element. DelvUI's latest update also underwent modifications to the way how mouse events are handled which have been causing issues for some people. In order to eliminate possible sources of which part is causing these issues, there is now an option under "General Settings" -> "Window Settings" that allows you to disable this system.
 
 This option may get removed in the future, depending on whether it is still needed once DelvUI has reworked their internal handling of mouse events.
 
