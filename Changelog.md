@@ -16,7 +16,7 @@ A dedicated section for customizing the Auxiliary Bar is available in Umbra's se
 
 ## To DelvUI users
 
-Umbra 2.2.17 introduced interoperability with DelvUI's window clipping system which prevents it from intercepting mouse events while an Umbra popup or window is rendered on top of a DelvUI element. DelvUI's latest update also underwent modifications to the way how mouse events are handled which have been causing issues for some people. In order to eliminate possible sources of which part is causing these issues, there is now an option under "General Settings" -> "Window Settings" that allows you to disable this system.
+Umbra 2.2.17 introduced interoperability with DelvUI's window clipping system which prevents it from intercepting mouse events while an Umbra popup or window is rendered on top of a DelvUI element. DelvUI's latest update also underwent modifications to the way how mouse events are handled. Somewhere along the line users have reported issues with interactivity on DelvUI's elements. In order to eliminate possible sources of which part is causing these issues, there is now an option under "General Settings" -> "Window Settings" that allows you to opt-out of this system. If you notice any changes in behavior after either enabling or disabling this setting, please report your findings on the DelvUI discord server to keep the conversation in one place.
 
 This option may get removed in the future, depending on whether it is still needed once DelvUI has reworked their internal handling of mouse events.
 
