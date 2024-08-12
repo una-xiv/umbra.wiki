@@ -2,9 +2,17 @@
 
 ## Auxiliary Bar
 
-This update introduces the **Auxiliary Bar**, which is an _additional toolbar_ that can placed anywhere on the screen to host additional widgets, next to the main toolbar. This toolbar is a _simplified_ version of the main toolbar and is designed to automatically grow in size as you add widgets to it. Since it can be placed anywhere on the screen, it is not meant to stretch to the edges of the screen by design, and also consists of one "column" compared to the three the main toolbar has. You can customize the alignment of this bar to control the way widget popups are positioned.
+This update introduces the Auxiliary Bar, an additional toolbar designed to complement the main toolbar, allowing you to place extra widget instances anywhere on the screen, independent of the main toolbar.
 
-This toolbar shares the same profile as the main toolbar. This means that any toolbar profiles you have will store widgets on the auxiliary bar as well. You can find a dedicated section to customize this bar in Umbra's settings window under the "_Auxiliary Widgets_" category.
+### Key Features
+
+1. **Flexible Placement:** The Auxiliary Bar can be positioned anywhere on the screen, both horizontally and vertically. Unlike the main toolbar, it does not stretch to the edges of the screen but instead expands as you add more widgets. You can also customize the bar's alignment, choosing whether it grows from left to right, centers itself, or grows from right to left. This setting also affects the positioning of any popups opened from widgets on the bar.
+
+2. **Customization Options:** You can personalize the visual style of the Auxiliary Bar to either match the appearance of the main toolbar or opt for a transparent look. There is also an option to enable or disable the shadow effect around the bar, depending on your preference.
+
+3. **Profile Integration:** The Auxiliary Bar shares the same profile as the main toolbar. This means that any toolbar profiles you have will include the widgets stored on the Auxiliary Bar as well, ensuring a consistent experience across both toolbars.
+
+A dedicated section for customizing the Auxiliary Bar is available in Umbra's settings window under the "Auxiliary Widgets" category.
 
 ## To DelvUI users
 
