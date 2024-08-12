@@ -12,7 +12,7 @@ This update introduces the Auxiliary Bar, an additional toolbar designed to comp
 
 3. **Profile Integration:** The Auxiliary Bar shares the same profile as the main toolbar. This means that any toolbar profiles you have will include the widgets stored on the Auxiliary Bar as well, ensuring a consistent experience across both toolbars.
 
-A dedicated section for customizing the Auxiliary Bar is available in Umbra's settings window under the "Auxiliary Widgets" category.
+A dedicated section for customizing the Auxiliary Bar is available in Umbra's settings window under the "Auxiliary Bar" category.
 
 ## To DelvUI users
 
