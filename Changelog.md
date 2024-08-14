@@ -1,3 +1,32 @@
+# Umbra 2.2.21
+
+## New Additions
+
+- Added an **Ornaments picker** to the Shortcut Panel widget.
+- Added an **Extra Commands** picker to the Shortcut Panel widget (for gpose, idle cam and alarm).
+
+## Improvements & Fixes
+
+This update only contains a refactor of the underlying system of the shortcuts panel widget, which now introduces a
+"provider" system that makes it easier to add new shortcut-types in the future. Besides the two new additions, you
+shouldn't notice any changes in the UI or functionality.
+
+***
+
+# Umbra 2.2.20
+
+## New Additions
+
+- Added a **Miscellaneous** category to the "Teleport" widget.
+- Added a "Hide in Cutscenes" option to the Auxiliary Bar. This option takes precedence over the other conditional visibility settings.
+
+## Fixes & Improvements
+
+- Ensure the server info bar doesn't cause a crash anymore if another plugin sets their entry text to NULL.
+- Fixed an issue causing a crash-to-desktop when the Duty Recorder Widget was added to the toolbar.
+
+***
+
 # Umbra 2.2.19
 
 ## New Additions
