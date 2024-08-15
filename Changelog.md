@@ -1,3 +1,19 @@
+# Umbra 2.2.22
+
+## New Additions
+
+- Added an option to customize the width of the columns in the teleport widget.
+- Added an option to open expansions on hover in the teleport widget.
+- Added numbers and colored rank names in the societal relations widget.
+
+## Fixes & Improvements
+
+- Reworked the TextDecoder (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Updated almost a lot of German translations(by [Haselnussbomber](https://github.com/Haselnussbomber))
+- Removed the "C" rank mobs from the Hunt World Markers settings, because C rank mobs are imaginary.
+
+***
+
 # Umbra 2.2.21
 
 ## New Additions
@@ -5,7 +21,7 @@
 - Added an **Ornaments picker** to the Shortcut Panel widget.
 - Added an **Extra Commands** picker to the Shortcut Panel widget (for gpose, idle cam and alarm).
 
-## Improvements & Fixes
+## Fixes & Improvements 
 
 This update only contains a refactor of the underlying system of the shortcuts panel widget, which now introduces a
 "provider" system that makes it easier to add new shortcut-types in the future. Besides the two new additions, you
