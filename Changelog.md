@@ -1,5 +1,9 @@
 # Umbra 2.2.23
 
+## New Additions
+
+- Added Food Buttons to the "Companion" widget that allows you to feed your Chocobo with different types of food. The visibility of these buttons can be toggled on or off in the settings window of this widget.
+
 
 ## Fixes & Improvements
 
