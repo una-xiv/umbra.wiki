@@ -1,3 +1,12 @@
+# Umbra 2.2.23
+
+
+## Fixes & Improvements
+
+- Fixes wrong translations of "Item" to "Artikel" instead of "Gegenstand" (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+***
+
 # Umbra 2.2.22
 
 ## New Additions
