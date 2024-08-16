@@ -3,7 +3,8 @@
 
 ## Fixes & Improvements
 
-- Fixes wrong translations of "Item" to "Artikel" instead of "Gegenstand" (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Fixes wrong translations of "Item" to "Artikel" instead of "Gegenstand". (By [Haselnussbomber](https://github.com/Haselnussbomber))
+- Fix the way the maximum rank of Societal Relations are displayed, which should now correctly show Allied vs Bloodsworn based on progression. (By [Haselnussbomber](https://github.com/Haselnussbomber))
 
 ***
 
