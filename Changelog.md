@@ -1,3 +1,12 @@
+# Umbra 2.2.24
+
+## Fixes & Improvements
+
+- Properly dispose of World Marker resources (texture memory) when a marker is no longer on screen.
+- Prohibit using the teleport action if the player is in a transient state between casting and actually being mounted.
+
+***
+
 # Umbra 2.2.23
 
 ## New Additions
