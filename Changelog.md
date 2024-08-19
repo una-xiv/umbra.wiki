@@ -1,7 +1,14 @@
 # Umbra 2.2.24
 
+## New Additions
+
+- Updated Umbra's logo & repository README.
+- Added text size options to the Durability & Spiritbond widget.
+- Added more visibility state options to the Auxiliary Bar (Duty, Combat & PvP).
+
 ## Fixes & Improvements
 
+- Prevent the Currencies widget from showing a hover effect if the popup has been disabled in the settings.
 - Properly dispose of World Marker resources (texture memory) when a marker is no longer on screen.
 - Prohibit using the teleport action if the player is in a transient state between casting and actually being mounted.
 
