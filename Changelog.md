@@ -9,6 +9,7 @@
 
 - Prevent shortcuts from being accidentally removed from the panel when the panel is opened during times when the game thinks certain actions are not unlocked (e.g. during PvP or certain loading screens)
 - Changed the default popup sound to match the sound the game plays for similar actions.
+- Enabled threaded style computation by default. This improves performance by at least 3X but may show a slight 1-frame flicker when opening the teleport widget. If this bothers you, head over to General Settings -> Experimental Settings and disable the option there.
 
 ***
 
