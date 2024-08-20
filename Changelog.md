@@ -2,8 +2,10 @@
 
 ## New Additions
 
-- Added an option to use the FFXIV mouse cursor.
 - Added a new display option to the "Durability & Spiritbond" widget that only shows the percentages as stacked labels.
+- Added an option to use the FFXIV mouse cursor. You can turn this on or off in the General Settings tab. Note that this is a _global setting_ in Dalamud, meaning if other plugins already fiddle with this option, changing it in Umbra may have no effect. It is known that DelvUI overrides this by default at time of writing.
+
+-# P.S. This time there won't be any annoying machine-gun sounds when the mouse cursor changes. I promise.
 
 ## Fixes & Improvements
 
