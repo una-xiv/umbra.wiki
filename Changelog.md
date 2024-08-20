@@ -1,3 +1,17 @@
+# Umbra 2.2.25
+
+## New Additions
+
+- Added an option to use the FFXIV mouse cursor.
+- Added a new display option to the "Durability & Spiritbond" widget that only shows the percentages as stacked labels.
+
+## Fixes & Improvements
+
+- Prevent shortcuts from being accidentally removed from the panel when the panel is opened during times when the game thinks certain actions are not unlocked (e.g. during PvP or certain loading screens)
+- Changed the default popup sound to match the sound the game plays for similar actions.
+
+***
+
 # Umbra 2.2.24.1
 
 ## Fixes & Improvements
