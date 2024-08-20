@@ -1,3 +1,10 @@
+# Umbra 2.2.25.1 (Hotfix)
+
+- Set the default value of "Use the Game's mouse cursor" to false to keep the original behavior by default.
+- Fixed a memory leak in the world marker renderer.
+
+***
+
 # Umbra 2.2.25
 
 ## New Additions
