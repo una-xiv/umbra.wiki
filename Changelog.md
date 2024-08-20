@@ -2,8 +2,8 @@
 
 ## Fixes & Improvements
 
-This release only contains internal fixes and improvements that involve disposal of resources and memory management.
-There are no user-facing changes in this release.
+This release solely consists of fixes and improvements that involve disposal of resources and memory management. There
+are no user-facing changes in this version.
 
 ***
 
