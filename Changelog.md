@@ -1,3 +1,12 @@
+# Umbra 2.2.24.1
+
+## Fixes & Improvements
+
+This release only contains internal fixes and improvements that involve disposal of resources and memory management.
+There are no user-facing changes in this release.
+
+***
+
 # Umbra 2.2.24
 
 ## New Additions
