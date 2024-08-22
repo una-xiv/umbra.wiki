@@ -1,3 +1,17 @@
+# Umbra 2.2.28
+
+## New Additions
+
+- Added "Right-click" options to the "Custom Button" widget that allows you to add an additional command or website to open when right-clicking a custom button.
+- Added a "Revert to default value" button that appears in Umbra's Settings Window when a value has changed under General- or Marker settings.
+
+## Fixes & Improvements
+
+- Fixed some world markers disappearing on certain camera angles.
+- Fixed search not working in the Shortcut Panel's Macro Picker window.
+
+***
+
 # Umbra 2.2.27
 
 ## New Additions
