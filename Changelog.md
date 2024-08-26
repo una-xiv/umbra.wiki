@@ -9,7 +9,7 @@
 
 ## Fixes & Improvements
 
-- Location Widget: Switch to "Single label" mode if sub-label (district or coordinates) is empty to ensure the text is centered properly.
+- Location Widget: Switch to "Single label" mode if sub-label (district or coordinates) is empty to ensure the text is centered properly in all situations.
 
 ***
 
