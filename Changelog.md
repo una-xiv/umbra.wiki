@@ -9,7 +9,7 @@
 ## Fixes & Improvements
 
 - Fixed a potential crash that might occur when restarting the plugin from the settings window while the appearance tab is active.
-- Fixed an issue where select (dropdown) elements were no longer visible when opening the settings window for the second time.
+- Fixed an issue where select (dropdown) input controls were no longer visible when opening the settings window for the second time.
 - The Unified Main Menu widget will now hide the avatar image if the icon id is set to 0.
 - Streamlined all icon button widgets (volume, markers control, plugin list, battle effects) to all share the same configuration options.
 
