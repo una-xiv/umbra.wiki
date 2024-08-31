@@ -18,6 +18,7 @@
 - The window system is no longer internal and can be used by plugin authors.
 - Input control nodes are no longer internal and can be used by plugin authors.
 - A generic "VariablesWindow" has been added that allows creating windows that show a list of categorized input controls for an arbitrary list of variables. The new Dynamic Menu widget uses this to allow users editing custom menu entries. A future update will replace the Widget Settings window with this variant as well.
+- A new "FormatNumber" method has been added to "I18N". This method allows formatting a number that complies with user settings for decimal- and thousands separators.
 
 ***
 
