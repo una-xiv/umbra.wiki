@@ -1,3 +1,16 @@
+# Umbra 2.2.34
+
+## New Additions
+
+- Added an **Icon Picker** for "Font-Awesome" icons (the ones you see in the icon-button widgets, such as Volume, Marker Control, Battle Effects, etc.)
+- Added Icon customization options to all widgets that have static icons.
+
+## Fixes & Improvements
+
+- Fixed the "Copy" and "Paste" buttons that were missing from widget instance settings windows.
+
+***
+
 # Umbra 2.2.33
 
 ## New Additions
