@@ -7,7 +7,7 @@
 
 ## Fixes & Improvements
 
-- Fixed the "Copy" and "Paste" buttons that were missing from widget instance settings windows.
+- Fixed the "Copy" and "Paste" buttons that went missing in 2.2.33 from widget instance settings windows.
 
 ***
 
