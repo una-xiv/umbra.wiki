@@ -4,6 +4,7 @@
 
 - Added an **Icon Picker** for "Font-Awesome" icons (the ones you see in the icon-button widgets, such as Volume, Marker Control, Battle Effects, etc.)
 - Added Icon customization options to all widgets that have static icons.
+- Added an indicator to the Emote List widget's emote picker window that indicates whether an emote is already present on the panel.
 
 ## Fixes & Improvements
 
