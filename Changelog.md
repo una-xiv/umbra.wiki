@@ -1,3 +1,13 @@
+# Umbra 2.2.36
+
+## New Additions
+
+## Fixes & Improvements
+
+- DurabilityWidget: Added options to specify how both durability and spiritbond values should be displayed. Available options are: Minimum, Average and Maximum. The default values are set to the original implementation. (by [alexpado](https://github.com/alexpado)).
+
+***
+
 # Umbra 2.2.35
 
 ## New Additions
