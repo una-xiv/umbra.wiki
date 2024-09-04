@@ -2,9 +2,11 @@
 
 ## New Additions
 
+- Added unique colors for the heart icons in the **Custom Deliveries** widget that can be configured from the Appearance tab in Umbra's settings window. These new colors are part of your color profile. (By [Bloodsoul](https://github.com/Bloodsoul))
+
 ## Fixes & Improvements
 
-- DurabilityWidget: Added options to specify how both durability and spiritbond values should be displayed. Available options are: Minimum, Average and Maximum. The default values are set to the original implementation. (by [alexpado](https://github.com/alexpado)).
+- Durability & Spiritbond widget: Added options to specify how both durability and spiritbond values should be displayed. Available options are: Minimum, Average and Maximum. The default values are set to the original implementation. (by [alexpado](https://github.com/alexpado)).
 
 ***
 
