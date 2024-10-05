@@ -1,3 +1,15 @@
+# Umbra 2.2.38
+
+## New Additions
+
+- Added an experience bar background to the gearset switcher widget. (By [alexpado](https://github.com/alexpado))
+
+## Fixes & Improvements
+
+- Fixed a couple of deprecations in de codebase.
+
+---
+
 # Umbra 2.2.37
 
 ## New Additions
