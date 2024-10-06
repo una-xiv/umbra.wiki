@@ -1,3 +1,16 @@
+# Umbra 2.2.39
+
+## Fixes & Improvements
+
+### Gearset Switcher
+- Progressbar now properly scale with the global UI Scale (By [alexpado](https://github.com/alexpado))
+
+### Durability Widget
+- Progressbar now properly scale with the global UI Scale (By [alexpado](https://github.com/alexpado))
+- Better layout for margins in split mode, which allow better scaling, too. (By [alexpado](https://github.com/alexpado))
+
+---
+
 # Umbra 2.2.38
 
 ## New Additions
