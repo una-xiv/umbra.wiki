@@ -5,6 +5,8 @@
 - Added an option to change the display mode of the experience bar in the Gearset Switcher widget: "Never", "Hide When Full" and "Always". (By [alexpado](https://github.com/alexpado))
 - Added an option to override the color of the experience bar in the Gearset Switcher widget. (By [alexpado](https://github.com/alexpado))
 - Added an option to the Gearset Switcher that allows you to customize the width of gearset buttons in the popup.
+- Added an option to the Stacked Clocks widget to enable/disable the popup.
+- Added a "Return" action to the Teleport Widget's Miscellaneous menu.
 
 ## Fixes & Improvements
 - Ensure the experience bar in the Gearset Switcher widget stretches across the full width of the widget. (Related Discord thread: [Gearset Switcher widget - Experience Bar](https://discord.com/channels/1263935915517149298/1292289493830991965)) (By [alexpado](https://github.com/alexpado))
