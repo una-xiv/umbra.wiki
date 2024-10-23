@@ -1,3 +1,13 @@
+# Umbra 2.2.41
+
+## Fixes & Improvements
+
+- Add support for GeneralAction and PvPQuickChat icons in macros (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Updated German translations (by [Bloodsoul](https://github.com/Bloodsoul)).
+- Updated Chinese translations (by [LittleNightmare](https://github.com/LittleNightmare) and [DeepseaXX](https://github.com/DeepseaXX)).
+
+---
+
 # Umbra 2.2.40
 
 ## New Additions
