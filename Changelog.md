@@ -1,3 +1,16 @@
+# Umbra 2.2.42
+
+## New Additions
+
+- WorldNameWidget: Add toggleable data center label (by [Drakime](https://github.com/Drakime)).
+
+## Fixes & Improvements
+
+-
+
+---
+
+
 # Umbra 2.2.41
 
 ## Fixes & Improvements
