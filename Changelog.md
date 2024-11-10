@@ -4,10 +4,6 @@
 
 - WorldNameWidget: Add toggleable data center label (by [Drakime](https://github.com/Drakime)).
 
-## Fixes & Improvements
-
--
-
 ---
 
 
