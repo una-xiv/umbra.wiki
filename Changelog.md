@@ -1,3 +1,10 @@
+# Umbra 2.3.0
+
+Umbra has been updated for **Patch 7.1**.
+Custom plugins should be recompiled against this (2.3) version of Umbra before they can be used again.
+
+---
+
 # Umbra 2.2.42
 
 ## New Additions
