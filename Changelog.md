@@ -2,7 +2,7 @@
 
 ## New Additions
 
-- Dynamic Menu Widget: Add support for alt-labels & icon color masks (By [Ivinedra](https://github.com/Ivinedra)).
+- Dynamic Menu Widget: Add support for alt-labels & icon color masks in "Custom Entry" items, (By [Ivinedra](https://github.com/Ivinedra)).
 
 ## Fixes & Improvements
 
