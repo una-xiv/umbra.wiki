@@ -1,8 +1,12 @@
-# Umbra 2.3.2
+# Umbra 2.3.3
 
 ## New Additions
 
 - Add an option to the Gearset Switcher that allows you to modify the height of gearset buttons in the popup (by [Drakime](https://github.com/Drakime)).
+
+---
+
+# Umbra 2.3.2
 
 ## Fixes & Improvements
 
