@@ -2,7 +2,18 @@
 
 ## New Additions
 
-- Add an option to the Gearset Switcher that allows you to modify the height of gearset buttons in the popup (by [Drakime](https://github.com/Drakime)).
+- Added a new World Marker Type that shows links to adjacent- and instanced areas.
+- Added available blue (feature) quests to the Quest Objective Markers with optional "red quest"-filter to show/hide unavailable quests due to job/level restrictions.
+- Added an option to enable/disable rounded corners of the toolbars and widget popup frames. You can find a checkbox for this in the General Settings -> Toolbar Settings and Appearance -> Popup Appearance sections respectively.
+- Added a right-click action to the Custom Deliveries widget to open the "Client List" window immediately, since it now shows more useful information.
+- Added a text-size configuration option to the experience bar widget.
+- Added a (XIV Instant Messenger)[https://github.com/NightmareXIV/XIVInstantMessenger] widget that gives you quick access to open conversations and has a visual indicator for unread messages. Note that this widget is only available (and visible in the widget list) if the XIV Instant Messenger plugin is installed and enabled. You may need to restart Umbra if you decide to install XIV Instant Messenger while Umbra is already running.
+- Added an option to the Gearset Switcher that allows you to modify the height of gearset buttons in the popup (by [Drakime](https://github.com/Drakime)).
+
+## Fixes & Improvements
+
+- Removed the decimal point from the World Markers.
+- Fixed an issue in the World Markers settings window in which some controls were showing unexpected behavior due to internal naming collisions.
 
 ---
 
