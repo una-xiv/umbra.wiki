@@ -1,3 +1,16 @@
+# Umbra 2.3.4
+
+## New Additions
+
+- Added an option that allows you to customize the maximum visible distance of world markers. This means that markers will no longer render if they are further away than the configured distance. You can find this option for each individual marker type under the "World Markers" panel in Umbra's settings window.
+
+## Fixes & Improvements
+
+- Fixed Adjacent Area Marker positions for maps with offsets. (Thanks Wildwolf!)
+- Added additional toggleable marker types to Adjacent Area Markers (Aetheryte, Aethernet, Taxi, etc.)
+
+---
+
 # Umbra 2.3.3
 
 ## New Additions
