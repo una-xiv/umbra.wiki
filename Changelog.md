@@ -1,3 +1,11 @@
+# Umbra 2.3.5
+
+## Fixes & Improvements
+
+- Fixed a crash in the Party Member World Markers due to the missing "Max Visible Distance" configuration variable (by [mustafakalash](https://github.com/mustafakalash)).
+
+---
+
 # Umbra 2.3.4
 
 ## New Additions
