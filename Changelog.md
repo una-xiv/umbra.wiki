@@ -1,3 +1,13 @@
+# Umbra 2.3.6
+
+## Fixes & Improvements
+
+- Fix MainCommandShortcut disabled status (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Switch to ProcessChatBoxEntry from ClientStructs (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Make ReadOnlySeString.ReplaceText replace all occurrences (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+---
+
 # Umbra 2.3.5
 
 ## Fixes & Improvements
