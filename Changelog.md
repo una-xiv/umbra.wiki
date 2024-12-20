@@ -1,3 +1,12 @@
+# Umbra 2.3.7
+
+## New Additions
+
+- Added the addition of bonus icons in the Custom Deliveries widget (By [wolfcomp](https://github.com/wolfcomp) and [Bloodsoul](https://github.com/Bloodsoul)).
+- Added max rank level color customization for the buttons in the gearset switcher widget (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 2.3.6
 
 ## Fixes & Improvements
