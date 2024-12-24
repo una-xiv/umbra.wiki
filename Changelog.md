@@ -1,3 +1,15 @@
+# Umbra 2.3.8
+
+## New Additions
+
+- Added an option to hide the "Lv. XXX" text from gearset buttons in the Gearset Switcher widget for jobs with capped levels.
+
+## Fixes & Improvements
+
+- Dynamically resize the width of the popup of the Custom Deliveries widget based on the amount of bonus icons shown.
+
+---
+
 # Umbra 2.3.7
 
 ## New Additions
