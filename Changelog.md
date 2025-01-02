@@ -8,6 +8,7 @@
 
 - Dynamically resize the width of the popup of the Custom Deliveries widget based on the amount of bonus icons shown.
 - Fixed the default "Max level indicator" text color. It wasn't supposed to look pink.
+- Split the location widget text into 2 lines when visiting the company workshop and the "Show district label" option is turned on.
 
 ---
 
