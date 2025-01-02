@@ -7,6 +7,7 @@
 ## Fixes & Improvements
 
 - Dynamically resize the width of the popup of the Custom Deliveries widget based on the amount of bonus icons shown.
+- Fixed the default "Max level indicator" text color. It wasn't supposed to look pink.
 
 ---
 
