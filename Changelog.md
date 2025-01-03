@@ -1,3 +1,11 @@
+# Umbra 2.3.9
+
+## Fixes & Improvements
+
+- Fixed the dynamic width calculation of the Custom Deliveries widget popup (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 2.3.8
 
 ## New Additions
