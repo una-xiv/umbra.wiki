@@ -2,7 +2,7 @@
 
 ## Fixes & Improvements
 
-- Fixed the dynamic width calculation of the Custom Deliveries widget popup (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixed the dynamic width calculation of the Custom Deliveries widget popup (By [wolfcomp](https://github.com/wolfcomp) and [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
