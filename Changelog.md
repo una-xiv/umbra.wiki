@@ -1,3 +1,11 @@
+# Umbra 2.3.10
+
+## Fixes & Improvements
+
+- Add Island Sanctuary ferry to Zone Markers (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 2.3.9
 
 ## Fixes & Improvements
