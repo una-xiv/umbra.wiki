@@ -3,6 +3,7 @@
 ## Fixes & Improvements
 
 - Add Island Sanctuary ferry to Zone Markers (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fix gearset switcher max level color for newly added sets (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
