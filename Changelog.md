@@ -1,3 +1,11 @@
+# Umbra 2.3.11
+
+## Fixes & Improvements
+
+- Shorten the placeholder text of the empty button in the Dynamic Menu Widget + tooltip added for clarity (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 2.3.10
 
 ## Fixes & Improvements
