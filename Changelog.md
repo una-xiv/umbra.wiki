@@ -3,6 +3,7 @@
 ## Fixes & Improvements
 
 - Shorten the placeholder text of the empty button in the Dynamic Menu Widget + tooltip added for clarity (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fix German translation in Volume Widget (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
