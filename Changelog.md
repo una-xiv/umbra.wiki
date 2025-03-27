@@ -1,5 +1,11 @@
 # Umbra 2.3.11 (_Upcoming_)
 
+Updated for Patch 7.2.
+
+Thanks you for the contributions:
+ - [Bloodsoul](https://github.com/Bloodsoul)
+ - [LTS-FFXIV](https://github.com/LTS-FFXIV)
+
 ## Fixes & Improvements
 
 - Shorten the placeholder text of the empty button in the Dynamic Menu Widget + tooltip added for clarity (By [Bloodsoul](https://github.com/Bloodsoul)).
