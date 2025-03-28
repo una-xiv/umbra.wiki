@@ -2,9 +2,7 @@
 
 Updated for Patch 7.2.
 
-Thanks you for the contributions:
- - [Bloodsoul](https://github.com/Bloodsoul)
- - [LTS-FFXIV](https://github.com/LTS-FFXIV)
+Thanks you for your contributions to this release: [Bloodsoul](https://github.com/Bloodsoul) and [LTS-FFXIV](https://github.com/LTS-FFXIV)!
 
 ## Fixes & Improvements
 
