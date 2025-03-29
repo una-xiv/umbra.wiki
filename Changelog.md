@@ -1,3 +1,16 @@
+# Umbra 2.3.12
+
+## New additions
+
+- Added a "Pick random job" to the gearset switcher. This button picks a random DoW/DoM job that is the highest level amongst your other gearsets. The button does nothing if there are no candidates to pick from (e.g. you only have one gearset). This was a request to "spice things up" when doing Daily Roulettes.
+
+## Fixes & Improvements
+
+- Removed the TextDecoder from Umbra that was responsible for some translations as this is now integrated into Dalamud itself (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Updated Umbra to use Dalamud.NET.SDK (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+---
+
 # Umbra 2.3.11
 
 Updated for Patch 7.2.
