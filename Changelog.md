@@ -1,4 +1,4 @@
-# Umbra 2.3.13
+# Umbra 2.3.14
 
 ## New additions
 
@@ -11,7 +11,7 @@
 
 ---
 
-# Umbra 2.3.12
+# Umbra 2.3.13
 
 ## New additions
 
@@ -21,6 +21,12 @@
 
 - Removed the TextDecoder from Umbra that was responsible for some translations as this is now integrated into Dalamud itself (by [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Updated Umbra to use Dalamud.NET.SDK (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+---
+
+# Umbra 2.3.12
+
+_We skipped this version. Don't ask us why._
 
 ---
 
