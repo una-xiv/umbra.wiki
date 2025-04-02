@@ -1,6 +1,6 @@
 # Umbra 2.3.14
 
-## New additions
+## New Additions
 
 - Added a "Compass" plugin.
 
@@ -13,7 +13,7 @@
 
 # Umbra 2.3.13
 
-## New additions
+## New Additions
 
 - Added a "Pick random job" to the gearset switcher. This button picks a random DoW/DoM job that is the highest level amongst your other gearsets. The button does nothing if there are no candidates to pick from (e.g. you only have one gearset). This was a request to "spice things up" when doing Daily Roulettes.
 
