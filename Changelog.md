@@ -26,7 +26,7 @@
 
 # Umbra 2.3.12
 
-_We skipped this version. Don't ask us why._
+_This version escaped our pipelines. Don't ask us where it went._
 
 ---
 
