@@ -1,3 +1,16 @@
+# Umbra 2.3.13
+
+## New additions
+
+- Added a "Compass" plugin.
+
+## Fixes & Improvements
+
+- Prohibit teleporting to estates while world visiting.
+- Show the correct zone name in redecorated houses (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+---
+
 # Umbra 2.3.12
 
 ## New additions
