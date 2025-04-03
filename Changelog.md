@@ -1,3 +1,11 @@
+# Umbra 2.3.15
+
+## Fixes & Improvements
+
+- Fixed a crash when restarting the game while having the Compass widget enabled.
+
+---
+
 # Umbra 2.3.14
 
 ## New Additions
