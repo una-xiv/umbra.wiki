@@ -1,3 +1,11 @@
+# Umbra 2.3.16
+
+## Fixes & Improvements
+
+- Add some missing tribe quest markers (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 2.3.15
 
 ## Fixes & Improvements
