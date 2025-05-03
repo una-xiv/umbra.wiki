@@ -1,3 +1,27 @@
+# Umbra 3.0.2 (Testing)
+
+## New additions
+
+- Added a "shorten" option to the Experience Bar widget for shown EXP values.
+- Added a "Profile Backup" step in the new installer/welcome window.
+- Added additional icons to the Game Icon picker window.
+
+## Fixes & Improvements
+
+- Auto-close the gearset switcher when clicking a gearset.
+- Fixed missing translation for the "Pick a random job" button.
+- Fixed a bad variable name in the Main Menu Widget (this is causing log-spam atm, sorry!)
+- Fixed clipping issues with DelvUI after closing a window or widget popup.
+- Fixed / improved the clip handler that allows game windows to draw in front of Umbra elements.
+- Fixed the missing scrollbar in the Unified Main Menu widget / minor graphical fixes.
+- Re-added the custom ID input field in the Game Icon picker.
+- Re-added option to set the menu height and reverse category order of the Unified Main Menu widget.
+- Re-added option to set the menu height of the Teleport widget for the Condensed layout.
+- Re-added the gradient options for buttons in the Gearset Switcher.
+- Increased the maximum allowed width of the Experience Bar widget.
+
+---
+
 # Umbra 3.0.1 (Testing)
 
 ## New Additions
