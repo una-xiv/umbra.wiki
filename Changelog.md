@@ -1,3 +1,25 @@
+# Umbra 3.0.1 (Testing)
+
+## New Additions
+
+- Added a "Vertical Orientation" option to Auxiliary Bars. You can now have vertical bars.
+- Added an option to configure the vertical item spacing in menus.
+
+## Fixes & Improvements
+
+- Fixed an issue with UI scaling not correctly working with the toolbar.
+- Fixed an issue in which the toolbar margin did not position the widgets correctly in the left column.
+- Fixed an issue in which icons were scaled too large with custom UI scaling.
+- Fixed an issue with overlapping/bad positioned columns in the toolbar when the toolbar wasn't stretched.
+- Fixed an issue in which disabled menu items did not have a "disabled" visual representation.
+- Fixed an issue in which disabled menu items were still clickable in the Unified Main Menu.
+- Fixed an issue with the animation playing on repeat in the Currencies Widget (The animation has been removed entirely)
+- Fixed an issue in the Currencies widget where the value of the tracked currency wasn't shown together with the label when sub-text is disabled.
+- Re-added the option to show/hide role titles in the Gearset Switcher.
+- Re-added the visual distinction between roles on gearset buttons in the Gearset Switcher.
+
+---
+
 # Umbra 3.0.0
 
 Umbra 3 is a major release that introduces several new features, improvements,
