@@ -14,6 +14,7 @@
 - Fixed clipping issues with DelvUI after closing a window or widget popup.
 - Fixed / improved the clip handler that allows game windows to draw in front of Umbra elements.
 - Fixed the missing scrollbar in the Unified Main Menu widget / minor graphical fixes.
+- Fixed the method used to check if you unlocked a Chocobo Companion.
 - Re-added the custom ID input field in the Game Icon picker.
 - Re-added option to set the menu height and reverse category order of the Unified Main Menu widget.
 - Re-added option to set the menu height of the Teleport widget for the Condensed layout.
