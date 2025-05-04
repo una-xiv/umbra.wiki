@@ -1,3 +1,12 @@
+# Umbra 3.0.3 (Testing)
+
+# Fixes & Improvements
+
+- Add missing translations to companion and gearset switcher widgets (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Strip soft hyphens from main menu entries
+
+---
+
 # Umbra 3.0.2 (Testing)
 
 ## New additions
