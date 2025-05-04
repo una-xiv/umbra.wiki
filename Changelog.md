@@ -3,7 +3,8 @@
 # Fixes & Improvements
 
 - Add missing translations to companion and gearset switcher widgets (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Strip soft hyphens from main menu entries
+- Strip soft hyphens from main menu entries.
+- Eliminate jitter when moving things around.
 
 ---
 
