@@ -11,6 +11,7 @@
 - Fixed the shown Umbra version in the Settings Window (by [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Fixed broken icons in the Game Icon Picker window.
 - Fixed a crash caused by the Volume Widget.
+- Fixed the Grand Company seal cap in the Currencies Widget.
 - Show a crash-logger window when a widget fails to instantiate for easier reporting.
 
 ---
