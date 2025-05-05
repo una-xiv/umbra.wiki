@@ -1,3 +1,20 @@
+# Umbra 3.0.4 (Testing)
+
+## New Additions
+
+- Added a settings & shutdown/logout button to the Unified Main Menu (for that extra Windows XP flavour)
+
+## Fixes & Improvements
+
+- Fixed categories in the Game Icon Picker not showing in the correct language after changing it (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Fixed the Ko-Fi support link (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixed the shown Umbra version in the Settings Window (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Fixed broken icons in the Game Icon Picker window.
+- Fixed a crash caused by the Volume Widget.
+- Show a crash-logger window when a widget fails to instantiate for easier reporting.
+
+---
+
 # Umbra 3.0.3 (Testing)
 
 ## New Additions
