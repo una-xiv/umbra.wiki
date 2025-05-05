@@ -1,10 +1,21 @@
 # Umbra 3.0.3 (Testing)
 
-# Fixes & Improvements
+## New Additions
+
+- Added the "/umbra-aux" chat command that allows you to hide auxiliary bars by their name.
+- Added a font size option for menu popups of widgets.
+
+## Fixes & Improvements
 
 - Add missing translations to companion and gearset switcher widgets (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Strip soft hyphens from main menu entries.
 - Eliminate jitter when moving things around.
+- Fixed the mouse activation area for the toolbar in auto-hide mode when using custom margins.
+- Fixed the CompassWidget not working correctly with camera angles when Marker Compass is disabled. 
+- Fixed the visual distinction for disabled widgets in the Settings Window.
+- Fixed a missing translation for the Create Gearset button in the Gearset Switcher.
+- Re-add gearset button size options for the Gearset Switcher.
+- Re-add the "hide prefix" option in the Gearset Switcher to hide certain gearsets starting with the given prefix text.
 
 ---
 
