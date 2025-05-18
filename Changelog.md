@@ -1,3 +1,15 @@
+# Umbra 3.0.5 (Testing)
+
+## Fixes & Improvements
+
+- Fix missing translation in the tooltip of the unread mail indicator widget (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Hide completed Aether Current world markers after collecting one.
+- Removed a left-over debug message when toggling auxiliary bars using the `/umbra-aux` chat-command.
+- Added an option to show map names in the condensed layout of the Teleporter Widget.
+
+---
+
+
 # Umbra 3.0.4 (Testing)
 
 ## New Additions
