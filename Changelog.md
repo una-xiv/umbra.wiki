@@ -4,7 +4,7 @@
 
 - Add aetheryte point for MaMool Ja tribe (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Add world marker type for Occult Survey Points
-- Add world marker type for Occult pots (akin to bunny fates in Eureka)
+- Add world marker type for Occult Pots (akin to bunny fates in Eureka) (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 
 ## Fixes & Improvements
 
