@@ -1,3 +1,19 @@
+# Umbra 3.0.6 (Testing)
+
+## New additions
+
+- Add aetheryte point for MaMool Ja tribe (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Add world marker type for Occult Survey Points
+- Add world marker type for Occult pots (akin to bunny fates in Eureka)
+
+## Fixes & Improvements
+
+- Fixed teleport cost not updated after switching zones in the Teleport Widget.
+- Fixed a word-wrapping issue in the tab-description texts in the settings window.
+
+---
+
+
 # Umbra 3.0.5 (Testing)
 
 ## Fixes & Improvements
