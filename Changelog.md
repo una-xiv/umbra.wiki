@@ -1,3 +1,22 @@
+# Umbra 3.0.7 (Testing)
+
+## New additions
+
+- Added a script system for dynamic button labels, allowing for placeholders in custom button labels in widgets.
+- Added phantom job icons to the Game Icon Picker window.
+
+## Fixes & Improvements
+
+- Fixed popup flyout position on vertically aligned auxiliary bars.
+- Fixed a missing tooltip translation on the Import button of widgets (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixed an issue where treasure world markers would remain visible after opening them.
+- Slight improvements in performance in the Dynamic & Collection button widgets.
+- Increased the URL character limit from 100 to 4096 characters in DynamicMenu entries.
+- Currencies Widget: Use overflow color in the progress bar when a currency is capped.
+- Currencies Widget: Use the weekly caps instead of global ones for the limited tomestones.
+
+---
+
 # Umbra 3.0.6 (Testing)
 
 ## New additions
