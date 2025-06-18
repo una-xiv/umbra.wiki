@@ -1,3 +1,12 @@
+# Umbra 3.0.8 (Testing)
+
+## Fixes & Improvements
+
+- Fixed a crash when opening the Volume Widget after logging out and back in.
+- Added a "Disable Custom Plugins" button to the crash report dialog. Note that you still need to manually reload Umbra via Dalamud's plugins window.
+
+---
+
 # Umbra 3.0.7 (Testing)
 
 ## New additions
