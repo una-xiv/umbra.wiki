@@ -1,3 +1,12 @@
+# Umbra 3.0.10
+
+## Fixes & Improvements
+
+- Fixed Auxiliary bars not respecting the configured Toolbar Height setting. 
+- Removed the option to turn off Threaded Style Computation. It is now on by default.
+
+---
+
 # Umbra 3.0.9 (Testing)
 
 This is likely the last version before going to stable, unless other pressing issues come up during testing.
