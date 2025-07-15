@@ -3,7 +3,10 @@
 ## Fixes & Improvements
 
 - The toolbar icon of the Volume Widget will now reflect the channel specified in the "right-click mute toggle" option. (By [Bloodsoul](https://github.com/Bloodsoul)).
-- 
+- Make some of the German translations less formal. (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixed a French translation that accidentally snuck into the German translations of the Gearset Switcher widget. (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
 
 # Umbra 3.0.10
 
