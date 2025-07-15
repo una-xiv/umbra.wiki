@@ -1,3 +1,10 @@
+# Umbra 3.0.11
+
+## Fixes & Improvements
+
+- The toolbar icon of the Volume Widget will now reflect the channel specified in the "right-click mute toggle" option. (By [Bloodsoul](https://github.com/Bloodsoul)).
+- 
+
 # Umbra 3.0.10
 
 ## Fixes & Improvements
