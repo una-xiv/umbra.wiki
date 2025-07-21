@@ -1,3 +1,11 @@
+# Umbra 3.0.12
+
+## Fixes & Improvements
+
+- Reimplemented the custom label option to Gearset Switcher widget. (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.0.11
 
 ## Fixes & Improvements
