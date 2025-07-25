@@ -3,6 +3,7 @@
 ## Fixes & Improvements
 
 - Reimplemented the custom label option to Gearset Switcher widget. (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Add tooltip text to item buttons when some of the text isn't being displayed. (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
