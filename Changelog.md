@@ -1,3 +1,13 @@
+# Umbra 3.1.1
+
+## Fixes & Improvements
+
+- Add support for BC5/BC7 textures. Thanks Wildwolf & Kizer!
+- Add support for right-click & modifier-keys on server info bar buttons.
+- Minor performance optimizations in the drawing library.
+
+---
+
 # Umbra 3.1.0
 
 ## Fixes & Improvements
