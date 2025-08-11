@@ -1,3 +1,11 @@
+# Umbra 3.1.2
+
+## Fixes & Improvements
+
+- Fixed the pots timer in Occult Crescent. (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+
+---
+
 # Umbra 3.1.1
 
 ## Fixes & Improvements
