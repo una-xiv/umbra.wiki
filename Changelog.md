@@ -2,7 +2,10 @@
 
 ## Fixes & Improvements
 
+- Added a vertical alignment option to auxiliary bar settings (By [alexpado](https://github.com/alexpado)).
 - Fixed the pots timer in Occult Crescent. (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixed the Currencies Widget custom text colours being overridden (By [Enriath](https://github.com/Enriath)).
+- Fixed the custom width setting for the Separator widget (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
