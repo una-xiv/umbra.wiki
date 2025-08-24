@@ -1,3 +1,19 @@
+# Umbra 3.1.3
+
+## New Additions
+
+### Volume Widget Presets
+
+The volume widget now contains a set of 5 buttons at the top which allows you to store and load presets for volume levels and settings. Simply activate a preset by clicking on it and make adjustments as you see fit. The next time you activate the same preset, it will restore all settings as they were when you last modified them. An active preset can be toggled on and off, similar to that of a checkbox. Changes made while no preset is active are not stored anywhere, except for the configuration in the game itself.
+
+### Scenario Guide Widget
+
+A new Scenario Guide (MSQ) widget has been added that allows you to see the current quest of the MSQ. Clicking the widget opens the map in the same way as clicking on the official Scenario Guide. As a bonus, it also allows you to track your overall MSQ-progress by counting the amount of completed quests compared to the total amount. This feature can be toggled on/off on-demand in the widget settings.
+
+
+
+---
+
 # Umbra 3.1.2
 
 ## Fixes & Improvements
