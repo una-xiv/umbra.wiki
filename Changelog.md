@@ -8,7 +8,7 @@ The volume widget now contains a set of 5 buttons at the top which allows you to
 
 ### Scenario Guide Widget
 
-A new Scenario Guide (MSQ) widget has been added that allows you to see the current quest of the MSQ. Clicking the widget opens the map in the same way as clicking on the official Scenario Guide. As a bonus, it also allows you to track your overall MSQ-progress by counting the amount of completed quests compared to the total amount. This feature can be toggled on/off on-demand in the widget settings.
+A new Scenario Guide widget has been added that allows you to see the current quest of the Main Story Quest (MSQ). Clicking the widget opens the map in the same way as clicking on the official Scenario Guide on your HUD. As a bonus, it also allows you to track your overall MSQ-progress by counting the amount of completed quests compared to the total amount. This feature can be toggled on/off on-demand in the widget settings.
 
 
 
