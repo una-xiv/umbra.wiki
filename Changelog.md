@@ -10,7 +10,25 @@ The volume widget now contains a set of 5 buttons at the top which allows you to
 
 A new Scenario Guide widget has been added that allows you to see the current quest of the Main Story Quest (MSQ). Clicking the widget opens the map in the same way as clicking on the official Scenario Guide on your HUD. As a bonus, it also allows you to track your overall MSQ-progress by counting the amount of completed quests compared to the total amount. This feature can be toggled on/off on-demand in the widget settings.
 
+### Fixed width for Auxiliary bars
 
+Thanks to [alexpado](https://github.com/alexpado), you can now set a fixed width for your auxiliary bars to fit it nicely inside your HUD-setup. In addition to that, you can also change the _sizing mode_ of the Separator widget to let it fill the remaining space on your toolbar. This effectively allows you to align/position widgets across your toolbar as you see fit.
+
+### Single Server Info Bar Entry Widget
+
+A new widget has been added that allows you to add a single entry from the server info bar to your toolbar. This allows you to, for example, place the Orchestrion or DailyDuty information anywhere you want. The list of available entries is updated dynamically as you load/unload plugins or change settings in other plugins. Simply reopen the settings window of this widget to get an updated list to choose from.
+
+## Fixes & Improvements
+
+- Improved filtering options for the Gearset Switcher, allowing you to either show or hide gearsets with specified prefixes.
+- Added an option to the Gearset switcher to hide the header element in the popup.
+- Added an option to configure Macro buttons in the Dynamic Menu widget to make them more easily distinguishable from each other.
+- Added time formatting options to the Weather Forecast widget.
+- Changed some input nodes to be draggable in the settings window. For example, you can now drag to move your aux bar.
+- Fixed context menus rendering off-screen when opening them for the first time.
+- Added a right-click action to the coordinates widget to copy your current coordinates to the clipboard.
+- Added a preliminary version of the Alarms widget. More functionality will be added after a Dalamud/CS update.
+- Fixed various German translations (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
