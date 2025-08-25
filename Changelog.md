@@ -29,6 +29,7 @@ A new widget has been added that allows you to add a single entry from the serve
 - Added a right-click action to the coordinates widget to copy your current coordinates to the clipboard.
 - Added a preliminary version of the Alarms widget. More functionality will be added after a Dalamud/CS update.
 - Fixed various German translations (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixed an issue where the volume widget was changing its size when the icon changes (e.g. due to muting/unmuting)
 
 ---
 
