@@ -1,3 +1,11 @@
+# Umbra 3.1.4
+
+## Fixes & Improvements
+
+- Fixed a regression that broke the non-stretched option of the main toolbar. (By [alexpado](https://github.com/alexpado)).
+
+---
+
 # Umbra 3.1.3
 
 ## New Additions
