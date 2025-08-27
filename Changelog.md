@@ -1,3 +1,11 @@
+# Umbra 3.1.5
+
+## Fixes & Improvements
+
+- Add cosmic exploration teleport tickets to the Teleport Widget. (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.4
 
 ## Fixes & Improvements
