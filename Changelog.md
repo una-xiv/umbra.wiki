@@ -1,3 +1,12 @@
+# Umbra 3.1.6
+
+## Fixes & Improvements
+
+- Fixed an issue where Umbra might crash if you never used the Toolbar Profiles feature before. (By [alexpado](https://github.com/alexpado)).
+- Fixed a regression where Auxiliary bars would remain visible when they shouldn't be. (By [alexpado](https://github.com/alexpado)).
+
+---
+
 # Umbra 3.1.5
 
 ## Fixes & Improvements
