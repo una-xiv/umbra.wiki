@@ -1,3 +1,9 @@
+# Umbra 3.1.7
+
+## Fixes & Improvements
+
+- Fix hunt world markers not always being visible & make sure to remove all markers on map change. (By [alexpado](https://github.com/alexpado)).
+
 # Umbra 3.1.6
 
 ## Fixes & Improvements
