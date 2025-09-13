@@ -2,7 +2,11 @@
 
 ## Fixes & Improvements
 
-- Fix hunt world markers not always being visible & make sure to remove all markers on map change. (By [alexpado](https://github.com/alexpado)).
+- Added two new customizable theme colors for tooltips. (By [alexpado](https://github.com/alexpado)).
+- Fixed an issue where hunt world markers were not always being visible when there are multiples of the same type on the map. (By [alexpado](https://github.com/alexpado)).
+- Fixed various UI issues related to scrollbar colors not respecting the theme. (By [alexpado](https://github.com/alexpado)).
+- Fixed an issue in data migration on profiles with no widgets. (By [alexpado](https://github.com/alexpado)).
+- Fixed an issue in the Volume Widget where changes made in the UI settings were not persisted in presets. (By [alexpado](https://github.com/alexpado)).
 
 ---
 
