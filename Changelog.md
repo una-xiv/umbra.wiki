@@ -1,3 +1,11 @@
+# Umbra 3.1.8
+
+## Fixes & Improvements
+
+- Societies: Add teleport for Yok Huy (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.7
 
 ## Fixes & Improvements
