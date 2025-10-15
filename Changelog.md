@@ -3,6 +3,7 @@
 ## Fixes & Improvements
 
 - Societies: Add teleport for Yok Huy (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Add support for Deep Dungeon Treasure Coffers (by [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 
 ---
 
