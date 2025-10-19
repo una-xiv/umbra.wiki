@@ -1,3 +1,12 @@
+# Umbra 3.1.9
+
+## Fixes & Improvements
+
+- Add fixed width for the Emote Chat Indicator Widget (By [alexpado](https://github.com/alexpado)).
+- Allow negative horizontal padding for all widgets (By [alexpado](https://github.com/alexpado)).
+
+---
+
 # Umbra 3.1.8
 
 ## Fixes & Improvements
