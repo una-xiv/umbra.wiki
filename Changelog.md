@@ -4,8 +4,12 @@
 
 - Add fixed width for the Emote Chat Indicator Widget (By [alexpado](https://github.com/alexpado)).
 - Allow negative horizontal padding for all widgets (By [alexpado](https://github.com/alexpado)).
+- Add entry label to Widget Settings window for Single Server Info Bar widget (By [alexpado](https://github.com/alexpado)).
+- Dynamic Menu: Add "Move to top" and "Move to bottom" options to the context menu of items (By [alexpado](https://github.com/alexpado)).
 - Custom Deliveries: fix color usage for hearts; set hover to background instead of stroke (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Gearset Switcher: Add crafter specialist color highlight & customization (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Gearset Switcher: use input border hover instead of accent color (By [Bloodsoul](https://github.com/Bloodsoul)).
+
 
 ---
 
