@@ -5,6 +5,7 @@
 - Add fixed width for the Emote Chat Indicator Widget (By [alexpado](https://github.com/alexpado)).
 - Allow negative horizontal padding for all widgets (By [alexpado](https://github.com/alexpado)).
 - Custom Deliveries: fix color usage for hearts; set hover to background instead of stroke (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Gearset Switcher: Add crafter specialist color highlight & customization (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
