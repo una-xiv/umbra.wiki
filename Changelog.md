@@ -1,3 +1,11 @@
+# Umbra 3.1.10
+
+## Fixes & Improvements
+
+- Tidied up some code (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+
+---
+
 # Umbra 3.1.9
 
 ## Fixes & Improvements
