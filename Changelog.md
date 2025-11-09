@@ -2,7 +2,7 @@
 
 ## Fixes & Improvements
 
-- Tidied up some code & updated drawing library (by [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Tidied up some code & updated drawing library (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 
 ---
 
