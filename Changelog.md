@@ -1,3 +1,11 @@
+# Umbra 3.1.11
+
+## Fixes & Improvements
+
+- Updated Umbra for compatibility with Dalamud API 14. (By [wolfcomp](https://github.com/wolfcomp)).
+
+---
+
 # Umbra 3.1.10
 
 ## Fixes & Improvements
