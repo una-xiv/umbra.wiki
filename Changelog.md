@@ -1,18 +1,11 @@
-# Umbra 3.1.11
-
-## Fixes & Improvements
-
-- Updated Umbra for compatibility with Dalamud API 14 (By [wolfcomp](https://github.com/wolfcomp)).
-- Dynamic Menu: Hide 'Move to Top' and 'Move to Bottom' context menu entries for 'Add Item' entry (By [alexpado](https://github.com/alexpado)).
-- Some small fixes for 7.4.
-
----
-
 # Umbra 3.1.10
 
 ## Fixes & Improvements
 
 - Tidied up some code & updated drawing library (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Updated Umbra for compatibility with Dalamud API 14 (By [wolfcomp](https://github.com/wolfcomp)).
+- Dynamic Menu: Hide 'Move to Top' and 'Move to Bottom' context menu entries for 'Add Item' entry (By [alexpado](https://github.com/alexpado)).
+- Some small fixes for 7.4.
 
 ---
 
