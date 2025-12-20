@@ -7,6 +7,10 @@
 - Dynamic Menu: Hide 'Move to Top' and 'Move to Bottom' context menu entries for 'Add Item' entry (By [alexpado](https://github.com/alexpado)).
 - Some small fixes for 7.4.
 
+## Known Problems
+
+- Msq Widget: The progress bar currently only counts overall progression. This is due to invalid data being retrieved.
+
 ---
 
 # Umbra 3.1.9
