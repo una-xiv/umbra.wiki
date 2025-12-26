@@ -1,3 +1,16 @@
+# Umbra upcoming
+
+## Fixes & Improvements
+
+- Fixed an issue where custom plugin couldn't use ImGui (By [alexpado](https://github.com/alexpado)).
+- Added some missing icons to the icon picker (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+## Known Problems
+
+- Msq Widget: The progress bar currently only counts overall progression. This is due to invalid data being retrieved.
+
+---
+
 # Umbra 3.1.10
 
 ## Fixes & Improvements
