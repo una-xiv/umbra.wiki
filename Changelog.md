@@ -7,6 +7,7 @@
 - Fixed Occult Crescent Survey Point translations (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Added markers for Occult Crescent Carrots (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Added Mark Hunt Bill mobs to Hunt markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Added ARR Relic book target markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 
 ---
 
