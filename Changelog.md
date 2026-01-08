@@ -5,6 +5,7 @@
 - Fixed an issue where custom plugin couldn't use ImGui (By [alexpado](https://github.com/alexpado)).
 - Added some missing icons to the icon picker (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fixed Occult Crescent Survey Point translations (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Added markers for Occult Crescent Carrots (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 
 ---
 
