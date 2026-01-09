@@ -8,6 +8,7 @@
 - Added markers for Occult Crescent Carrots (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Added Mark Hunt Bill mobs to Hunt markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Added ARR Relic book target markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Improved Treasure Chest marker (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 
 ---
 
