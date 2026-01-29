@@ -1,4 +1,4 @@
-# Umbra upcoming
+# Umbra 3.1.11 (Upcoming)
 
 ## Fixes & Improvements
 
@@ -6,10 +6,12 @@
 - Added some missing icons to the icon picker (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fixed Occult Crescent Survey Point translations (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Added markers for Occult Crescent Carrots (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Added ability to enable label for the Volume widget. (By [GayPotatoEmma](https://github.com/GayPotatoEmma) & [Bloodsoul](https://github.com/Bloodsoul)).
 - Added Mark Hunt Bill mobs to Hunt markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Added ARR Relic book target markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Fixed an issue where marker were rendered for dead mobs (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Improved Treasure Chest marker (By [Haselnussbomber](https://github.com/Haselnussbomber)).
-- Added categories to the Dynamic Menu widget (By [Ivinedra](https://github.com/Ivinedra))
+- Added categories to the Dynamic Menu widget (By [Ivinedra](https://github.com/Ivinedra)).
 
 ---
 
