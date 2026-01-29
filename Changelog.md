@@ -9,6 +9,7 @@
 - Added Mark Hunt Bill mobs to Hunt markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Added ARR Relic book target markers (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Improved Treasure Chest marker (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- Added categories to the Dynamic Menu widget (By [Ivinedra](https://github.com/Ivinedra))
 
 ---
 
