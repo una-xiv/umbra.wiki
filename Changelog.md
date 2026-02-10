@@ -1,4 +1,13 @@
-# Umbra 3.1.11 (Upcoming)
+# Umbra (upcoming)
+
+## Fixes & Improvements
+
+- Fixed some translations (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Added markers for Eureka elementals (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+
+---
+
+# Umbra 3.1.11
 
 ## Fixes & Improvements
 
