@@ -1,9 +1,10 @@
-# Umbra (upcoming)
+# Umbra 3.1.12
 
 ## Fixes & Improvements
 
 - Fixed some translations (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Added markers for Eureka elementals (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Fixed error when calculating bonus for Custom Deliveries (By [wolfcomp](https://github.com/wolfcomp)).
 
 ---
 
