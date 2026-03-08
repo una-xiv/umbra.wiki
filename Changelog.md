@@ -1,3 +1,11 @@
+# Umbra upcoming
+
+## Fixes & Improvements
+
+- Added an option to hide the toolbar while editing the native HUD (By [wolfcomp](https://github.com/wolfcomp)).
+
+---
+
 # Umbra 3.1.12
 
 ## Fixes & Improvements
