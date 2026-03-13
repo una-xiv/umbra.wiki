@@ -3,7 +3,7 @@
 ## Fixes & Improvements
 
 - Added an option to hide the toolbar while editing the native HUD (By [wolfcomp](https://github.com/wolfcomp)).
-- Fixed UnifiedMainMenu character name for non-global players that can have only a single name (By [pyreymo](https://github.com/pyreymo)).
+- Unified Main Menu: Fixed character name for non-global players that can have a single name (By [pyreymo](https://github.com/pyreymo)).
 
 ---
 
