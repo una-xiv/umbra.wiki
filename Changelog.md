@@ -1,3 +1,11 @@
+# Umbra 3.1.14
+
+## Fixes & Improvements
+
+- Fixed missing DoH/DoL Pixel Sprites (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.13
 
 ## Fixes & Improvements
