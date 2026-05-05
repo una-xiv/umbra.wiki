@@ -7,6 +7,7 @@
 - Compass Marker: Early return when the viewport is to small to render the compass (By [wolfcomp](https://github.com/wolfcomp)).
 - Compass Marker: Added one-time logging in case we return early due to small viewport (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Added some missing icons to the icon picker and job selections (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Added world markers for active Gold Saucer GATEs (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 
 ---
 
