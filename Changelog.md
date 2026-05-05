@@ -8,6 +8,8 @@
 - Compass Marker: Added one-time logging in case we return early due to small viewport (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Added some missing icons to the icon picker and job selections (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Added world markers for active Gold Saucer GATEs (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- While attending Air Force One GATEs, the toolbars are being hidden (By [Haselnussbomber](https://github.com/Haselnussbomber)).
+- - as well as world markers (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
