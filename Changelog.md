@@ -1,3 +1,11 @@
+# Umbra 3.1.15
+
+## Fixes & Improvements
+
+- Compass Marker: Fix potential crash with Math.Clamp by calculating min and max directly (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.14
 
 ## Fixes & Improvements
