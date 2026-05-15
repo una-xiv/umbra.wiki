@@ -1,10 +1,12 @@
-# Umbra 3.1.15
+# Umbra 3.1.16
 
 ## Fixes & Improvements
 
 - Fix Compass Marker being forced to top left (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
+
+# Umbra 3.1.15
 
 ## Fixes & Improvements
 
