@@ -2,6 +2,12 @@
 
 ## Fixes & Improvements
 
+- Fix Compass Marker being forced to top left (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
+## Fixes & Improvements
+
 - Fix potential crash while calculating Compass Marker positions (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
