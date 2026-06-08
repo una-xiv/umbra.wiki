@@ -1,3 +1,11 @@
+# Umbra Upcoming
+
+## Fixes & Improvements
+
+- Custom Deliveries: Add teleport for Tiisol Ja (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.16
 
 ## Fixes & Improvements
