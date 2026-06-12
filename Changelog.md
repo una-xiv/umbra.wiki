@@ -3,6 +3,7 @@
 ## Fixes & Improvements
 
 - Custom Deliveries: Add teleport for Tiisol Ja (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Gearset Switcher: Add right click to the widget that opens the character window (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
