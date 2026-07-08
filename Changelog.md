@@ -1,3 +1,11 @@
+# Umbra upcoming
+
+## Fixes & Improvements
+
+- Fix Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
+
+---
+
 # Umbra 3.1.17
 
 ## Fixes & Improvements
