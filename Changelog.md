@@ -3,7 +3,7 @@
 ## Fixes & Improvements
 
 - Fix Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Add setting to render the toolbars in window draw list. By enabling it, other plugins may draw on top of Umbra.
+- Add setting to render the toolbars in window draw list. By enabling it in General Settings > Toolbar Settings, other plugins may draw on top of Umbra.
   This adds support for plugins that manage window layers like Gaolbreak (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
