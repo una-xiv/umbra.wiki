@@ -2,13 +2,13 @@
 
 ## Fixes & Improvements
 
-- Add setting "Use windows draw list" to Toolbar Settings. By enabling it, other plugins may draw on top of Umbra.
+- Adds setting "Use windows draw list" to Toolbar Settings. By enabling it, other plugins may draw on top of Umbra.
   This adds support for plugins that manage window layers. e.g. Gaolbreak (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Add setting to auto-hide Auxiliary Toolbars (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Add placeholders for Free Company name and tag (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Fix Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Fix possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV).
-- Fix for 24h clock displaying another format depending on operating system testtings (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Adds setting to auto-hide Auxiliary Toolbars (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Adds placeholders for Free Company name and tag (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixes Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Fixes possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV).
+- Fixes for 24h clock displaying another format depending on operating system testtings (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Weather Widget now displays time left for the current weather (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 
