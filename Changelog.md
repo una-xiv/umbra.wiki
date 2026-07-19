@@ -8,6 +8,8 @@
 - Add placeholders for Free Company name and tag (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fix Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fix possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV).
+- Fix for 24h clock displaying another format depending on operating system testtings (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Weather Widget now displays time left for the current weather (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 
 ---
