@@ -7,7 +7,7 @@
 - Adds setting to auto-hide Auxiliary Toolbars (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Adds placeholders for Free Company name and tag (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fixes Dynamic Menu placeholders not being updated (By [Bloodsoul](https://github.com/Bloodsoul)).
-- Fixes possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV).
+- Fixes possible Access Violation while accessing equipments (By [LTS-FFXIV](https://github.com/LTS-FFXIV)).
 - Fixes 24h clock displaying another format depending on operating system settings (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fixes 12h clock displaying leading zero (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Weather Widget now displays time left for the current weather (By [Bloodsoul](https://github.com/Bloodsoul)).
