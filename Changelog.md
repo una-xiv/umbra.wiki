@@ -17,7 +17,6 @@
 - Weather Widget now displays time left for the current weather (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Fix Teleport Widget keeping old housing entries e.g. when world visiting (By [Bloodsoul](https://github.com/Bloodsoul)).
 
-
 ---
 
 # Umbra 3.1.17
