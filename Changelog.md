@@ -2,7 +2,7 @@
 
 ## Fixes & Improvements
 
-- Fixed a bug with the new popup display options that removed the widget display options. You can now set both to your liking again (By [Bloodsoul](https://github.com/Bloodsoul)).
+- Phantom Jobs: Fixed a bug with the new popup display options that removed the widget display options. You can now set both to your liking again (By [Bloodsoul](https://github.com/Bloodsoul)).
 
 ---
 
