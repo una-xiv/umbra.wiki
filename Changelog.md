@@ -5,6 +5,7 @@
 - Phantom Jobs: Fixed a bug with the new popup display options that removed the widget display options. You can now set both to your liking again (By [Bloodsoul](https://github.com/Bloodsoul)).
 - Switching over the whole codebase to use ReadOnlySeString (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Fixed an error when using job specific profiles that came up with the Beastmaster job (By [wolfcomp](https://github.com/wolfcomp)).
+- Fixed Beastmaster not being shown as max level (By [danno-s](https://github.com/danno-s) & [wolfcomp](https://github.com/wolfcomp)).
 
 ---
 
