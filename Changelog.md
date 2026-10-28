@@ -6,6 +6,7 @@
 - Switching over the whole codebase to use ReadOnlySeString (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Fixed an error when using job specific profiles that came up with the Beastmaster job (By [wolfcomp](https://github.com/wolfcomp)).
 - Fixed Beastmaster not being shown as max level (By [danno-s](https://github.com/danno-s) & [wolfcomp](https://github.com/wolfcomp)).
+- Hide Toolbars and World Markers during Keybound Brawler (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 
 ---
 
