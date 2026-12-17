@@ -8,7 +8,7 @@
 - Fixed Beastmaster not being shown as max level (By [danno-s](https://github.com/danno-s) & [wolfcomp](https://github.com/wolfcomp)).
 - Hide Toolbars and World Markers during Keybound Brawler (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Updated Occult Crescent Pot chest locations + added support for Eureka Linker Pot Timer (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
-- Optimizations to drawing times, allocation and popup menus (By [wolfcomp](https://github.com/wolfcomp)).
+- Multiple optimizations to drawing times, allocation and popup menus (By [wolfcomp](https://github.com/wolfcomp)).
 
 ---
 
