@@ -9,6 +9,8 @@
 - Hide Toolbars and World Markers during Keybound Brawler (By [Haselnussbomber](https://github.com/Haselnussbomber)).
 - Updated Occult Crescent Pot chest locations + added support for Eureka Linker Pot Timer (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
 - Multiple optimizations to drawing times, allocation and popup menus (By [wolfcomp](https://github.com/wolfcomp)).
+- Wold Name Widget: Fix displayed Datacenter (By [GayPotatoEmma](https://github.com/GayPotatoEmma)).
+- Experience Bar Widget: Fix displayed shortened rested experience (By [alexpado](https://github.com/alexpado)).
 
 ---
 
